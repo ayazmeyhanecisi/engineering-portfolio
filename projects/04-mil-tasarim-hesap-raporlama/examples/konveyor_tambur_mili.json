@@ -1,0 +1,22 @@
+{
+  "name": "Konveyör tahrik tamburu mili (örnek)",
+  "meta": {"note": "Örnek girdi: bant gerginliği tambur ortasında iki noktadan etkiyor, kasnaktan tork. Değerler gösterim amaçlı varsayımdır."},
+  "L": 600.0,
+  "torque": 450000.0,
+  "rpm": 90,
+  "reliability": 0.95,
+  "temp_C": 30,
+  "n_target": 2.0,
+  "bearing_C10_kN": 33.2,
+  "bearing_life_req_h": 40000,
+  "material": {"name": "S355", "Sut": 510, "Sy": 355, "surface": "machined"},
+  "loads": [
+    {"name": "Tambur sol", "x": 150, "Fy": -6000, "Fz": 0},
+    {"name": "Tambur sağ", "x": 450, "Fy": -6000, "Fz": 0}
+  ],
+  "sections": [
+    {"name": "Sol göbek", "x": 150, "d": 50, "Kt": 2.0, "Kts": 1.6, "r_notch": 2.0},
+    {"name": "Orta", "x": 300, "d": 55, "Kt": 1.0, "Kts": 1.0, "r_notch": 5.0},
+    {"name": "Sağ göbek", "x": 450, "d": 50, "Kt": 2.0, "Kts": 1.6, "r_notch": 2.0}
+  ]
+}

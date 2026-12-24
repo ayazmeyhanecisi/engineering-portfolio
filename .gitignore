@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+**/outputs/run_log*.txt
+**/outputs/run_err*.txt
+Thumbs.db
+desktop.ini

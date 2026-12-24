@@ -1,0 +1,34 @@
+# Mühendislik Portföyü – ortak Python bağımlılıkları (Python 3.13)
+# Sayısal hesap & bilimsel
+numpy
+scipy
+pandas
+sympy
+# Görselleştirme
+matplotlib
+plotly
+kaleido
+# Parametrik CAD / mesh
+cadquery
+trimesh
+# Kontrol sistemleri
+control
+# Görüntü işleme / ML
+opencv-python-headless
+scikit-image
+scikit-learn
+# Raporlama
+reportlab
+pypdf
+openpyxl
+jinja2
+markdown
+# Dashboard / demo
+streamlit
+# Test
+pytest
+# FEM (Proje 1)
+gmsh
+meshio
+scikit-fem
+pyamg

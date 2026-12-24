@@ -1,0 +1,92 @@
+{
+  "generated": "2026-12-24 13:21",
+  "target": "y = log10(x), 1 ≤ x ≤ 10",
+  "dth2_deg": 60.0,
+  "dth4_deg": 90.0,
+  "mu_min_req_deg": 40.0,
+  "n_grid_valid": 49,
+  "three_point": {
+    "links": [
+      0.5477856931801639,
+      1.5076021460703555,
+      0.16265060548267155,
+      1.0
+    ],
+    "th2s_deg": 125.00000000000001,
+    "th4s_deg": 20.0,
+    "max_err_pct": 7.126330473172799,
+    "mu_min_deg": 40.87018096144952,
+    "grashof": {
+      "grashof": false,
+      "S+L": 1.670252751553027,
+      "P+Q": 1.547785693180164,
+      "crank_is_shortest": false
+    }
+  },
+  "optimum": {
+    "links": [
+      0.7330871046584168,
+      1.6943034967635147,
+      0.16943035228504003,
+      1.0
+    ],
+    "th2s_deg": 128.9723315078306,
+    "th4s_deg": 19.263201842393855,
+    "max_err_pct": 3.78769136210948,
+    "mu_min_deg": 40.000000000003006,
+    "grashof": {
+      "grashof": false,
+      "S+L": 1.8637338490485547,
+      "P+Q": 1.7330871046584169,
+      "crank_is_shortest": false
+    },
+    "branch": -1
+  },
+  "error_reduction_x": 1.8814443395419447,
+  "tradeoff": [
+    {
+      "mu_req": 20,
+      "max_err_pct": 2.369051610857044,
+      "mu_min_deg": 20.000000000003745
+    },
+    {
+      "mu_req": 25,
+      "max_err_pct": 2.838665520817678,
+      "mu_min_deg": 25.00000000100584
+    },
+    {
+      "mu_req": 30,
+      "max_err_pct": 2.8211328197318797,
+      "mu_min_deg": 30.087233007465382
+    },
+    {
+      "mu_req": 35,
+      "max_err_pct": 3.1787606248377767,
+      "mu_min_deg": 35.00000000089942
+    },
+    {
+      "mu_req": 40,
+      "max_err_pct": 3.8003247287085564,
+      "mu_min_deg": 40.090366223276234
+    },
+    {
+      "mu_req": 45,
+      "max_err_pct": 4.326306913239841,
+      "mu_min_deg": 45.05473258314216
+    },
+    {
+      "mu_req": 50,
+      "max_err_pct": 5.101772736723988,
+      "mu_min_deg": 50.059148436463786
+    }
+  ],
+  "full_turn_possible": false,
+  "kinematics": {},
+  "figures": {
+    "error": "outputs/figures/01_yapisal_hata.png",
+    "mech": "outputs/figures/02_mekanizma.png",
+    "mu": "outputs/figures/03_iletim_fonksiyon.png",
+    "trade": "outputs/figures/04_odunlesim.png"
+  },
+  "runtime_s": 7.2
+}

@@ -1,0 +1,100 @@
+{
+  "generated": "2026-12-24 13:17",
+  "program": {
+    "h": 25.0,
+    "rise_deg": 120,
+    "dwell_top_deg": 60,
+    "return_deg": 120,
+    "rpm": 300.0
+  },
+  "Rr": 8.0,
+  "m_follower": 0.25,
+  "preload_mm": 5.0,
+  "phi_max": 30.0,
+  "laws": {
+    "basit_harmonik": {
+      "v_max": 0.5890485665059536,
+      "a_max": 27.758262378063826,
+      "a_min": -27.758251814371196,
+      "j_max": 1308.077172999571,
+      "jerk_infinite": true,
+      "Rb_e0": 20.5,
+      "best": {
+        "e": 0.0,
+        "Rb": 20.5,
+        "phi_max": 25.649278191241912,
+        "rho_min": 28.499978303918
+      }
+    },
+    "sikloidal": {
+      "v_max": 0.749999857289888,
+      "a_max": 35.34291399035722,
+      "a_min": -35.34288709013741,
+      "j_max": 3330.9914853676596,
+      "jerk_infinite": false,
+      "Rb_e0": 22.5,
+      "best": {
+        "e": 0.0,
+        "Rb": 22.5,
+        "phi_max": 29.914760688155148,
+        "rho_min": 30.499976782577445
+      }
+    },
+    "polinom_345": {
+      "v_max": 0.7031248915533164,
+      "a_max": 32.4759422173769,
+      "a_min": -32.4759422173769,
+      "j_max": 5062.500000000001,
+      "jerk_infinite": false,
+      "Rb_e0": 20.5,
+      "best": {
+        "e": 0.0,
+        "Rb": 20.5,
+        "phi_max": 29.67175843057809,
+        "rho_min": 28.499978303918
+      }
+    },
+    "polinom_4567": {
+      "v_max": 0.8203123102183101,
+      "a_max": 42.26168124701277,
+      "a_min": -42.261633676673554,
+      "j_max": 4429.685450357726,
+      "jerk_infinite": false,
+      "Rb_e0": 26.5,
+      "best": {
+        "e": 0.0,
+        "Rb": 26.5,
+        "phi_max": 29.769987162075644,
+        "rho_min": 33.071820433135485
+      }
+    }
+  },
+  "selected": "sikloidal",
+  "design": {
+    "e": 0.0,
+    "Rb": 22.5,
+    "phi_max": 29.914760688155148,
+    "rho_min": 30.499976782577445
+  },
+  "k_N_per_mm": 2.0000000000001004,
+  "jump_rpm": {
+    "basit_harmonik": 882.1263305880694,
+    "sikloidal": 746.982890418562,
+    "polinom_345": 788.8166273152817,
+    "polinom_4567": 681.0754402641647
+  },
+  "Fc_min": 10.000000000000501,
+  "Fc_max": 60.00000000000301,
+  "rb_saving_offset_pct": 0.0,
+  "cad": {
+    "step": "outputs/cad/kam.step",
+    "csv": "outputs/cad/kam_profili_xy.csv"
+  },
+  "figures": {
+    "svaj": "outputs/figures/01_svaj.png",
+    "profile": "outputs/figures/02_kam_profili.png",
+    "rb": "outputs/figures/03_taban_dairesi.png",
+    "jump": "outputs/figures/04_sicrama.png"
+  },
+  "runtime_s": 5.1
+}

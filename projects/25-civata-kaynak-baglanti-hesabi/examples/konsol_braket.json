@@ -1,0 +1,7 @@
+{
+  "name": "konsol_braket",
+  "title": "Kolona Kaynaklı Konsol + Taban Cıvatası – Hesap Föyü",
+  "bolt": {"d": 10, "grade": "12.9", "l_K": 40, "D_A": 40, "F_A_max": 12000, "F_A_min": 0, "F_Kerf": 5000,
+           "alpha_A": 1.6, "mu_G": 0.12, "mu_K": 0.12, "n_load": 0.5, "p_G": 700},
+  "weld": {"h": 150, "b": 100, "e": 200, "P_max": 20000, "P_min": 0, "N": 2000000, "FAT": 36, "m": 3}
+}

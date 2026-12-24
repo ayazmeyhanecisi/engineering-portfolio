@@ -1,0 +1,165 @@
+{
+  "generated": "2026-12-24 14:35",
+  "true": {
+    "Q": 3.0,
+    "R0": 0.025,
+    "R1": 0.012,
+    "tau1": 25.0,
+    "R2": 0.018,
+    "tau2": 600.0
+  },
+  "identified": {
+    "R0": 0.025022345968285196,
+    "R1": 0.011992037130048767,
+    "tau1": 25.072640113789966,
+    "R2": 0.018238716847022073,
+    "tau2": 610.9490670547516
+  },
+  "param_err_pct": {
+    "R0": 0.08938387314076923,
+    "R1": -0.06635724959360711,
+    "tau1": 0.2905604551598717,
+    "R2": 1.3262047056781912,
+    "tau2": 1.8248445091252563
+  },
+  "ocv_fit_max_err_mV": 0.20598370559410384,
+  "hppc_levels": [
+    0.95,
+    0.85,
+    0.75,
+    0.65,
+    0.55,
+    0.45,
+    0.35,
+    0.25,
+    0.15,
+    0.08
+  ],
+  "sig_v": 0.005,
+  "sig_i": 0.02,
+  "bias_i": 0.03,
+  "soc_true0": 0.9,
+  "soc_guess0": 0.6,
+  "cycle_s": 6500,
+  "cycle_soc_end": 0.17802103696791519,
+  "cycle_I_mean": 1.2,
+  "cycle_I_max": 4.633149207829576,
+  "cycle_I_min": -2.041721537754783,
+  "names": {
+    "cc_wrong": "Coulomb sayma (başlangıç %60)",
+    "cc_right": "Coulomb sayma (başlangıç doğru)",
+    "ocv": "OCV tablosu (R0 düzeltmeli)",
+    "ekf_true": "EKF (gerçek parametreler)",
+    "ekf_id": "EKF (HPPC'den tanılanan)"
+  },
+  "metrics": {
+    "cc_wrong": {
+      "rmse_pct": 30.989299079786452,
+      "max_pct": 31.80990464437562,
+      "final_pct": 31.809887524856872,
+      "t_conv_s": 6500
+    },
+    "cc_right": {
+      "rmse_pct": 1.0956584687780646,
+      "max_pct": 1.809904644375615,
+      "final_pct": 1.8098875248568707,
+      "t_conv_s": 0
+    },
+    "ocv": {
+      "rmse_pct": 5.808912546922813,
+      "max_pct": 13.456900202483112,
+      "final_pct": 2.6622278178708463,
+      "t_conv_s": 6500
+    },
+    "ekf_true": {
+      "rmse_pct": 0.22550265092381433,
+      "max_pct": 0.4231198399013647,
+      "final_pct": 0.37657374345937134,
+      "t_conv_s": 0
+    },
+    "ekf_id": {
+      "rmse_pct": 0.1899867629990369,
+      "max_pct": 0.37451305520079525,
+      "final_pct": 0.3279419146178214,
+      "t_conv_s": 0
+    }
+  },
+  "robust": {
+    "Temel": {
+      "ekf": {
+        "rmse_pct": 0.19087638189037887,
+        "max_pct": 0.3909056683500306,
+        "final_pct": 0.33510607100517287,
+        "t_conv_s": 0
+      },
+      "cc": {
+        "rmse_pct": 1.0896757608536949,
+        "max_pct": 1.8046927258771133,
+        "final_pct": 1.8046927258771133,
+        "t_conv_s": 0
+      }
+    },
+    "Kapasite −%10 (yaşlanma)": {
+      "ekf": {
+        "rmse_pct": 1.5651954563090467,
+        "max_pct": 2.2521566925022887,
+        "final_pct": 1.5122751453463659,
+        "t_conv_s": 5682
+      },
+      "cc": {
+        "rmse_pct": 4.051016046009428,
+        "max_pct": 6.323541736179069,
+        "final_pct": 6.217295752256399,
+        "t_conv_s": 6500
+      }
+    },
+    "R0 +%50 (soğuk/yaşlanma)": {
+      "ekf": {
+        "rmse_pct": 3.9383607889565178,
+        "max_pct": 9.845454711368784,
+        "final_pct": 1.946125563606066,
+        "t_conv_s": 6429
+      },
+      "cc": {
+        "rmse_pct": 1.0896757608536949,
+        "max_pct": 1.8046927258771133,
+        "final_pct": 1.8046927258771133,
+        "t_conv_s": 0
+      }
+    },
+    "Akım ofseti 100 mA": {
+      "ekf": {
+        "rmse_pct": 0.6882968697466041,
+        "max_pct": 1.2617138775369323,
+        "final_pct": 1.2070106237735772,
+        "t_conv_s": 0
+      },
+      "cc": {
+        "rmse_pct": 3.6414069690317676,
+        "max_pct": 6.017007540691635,
+        "final_pct": 6.017007540691635,
+        "t_conv_s": 6500
+      }
+    },
+    "Gerilim gürültüsü 15 mV": {
+      "ekf": {
+        "rmse_pct": 0.1992516608963141,
+        "max_pct": 0.4264573333354449,
+        "final_pct": 0.34076524776436856,
+        "t_conv_s": 0
+      },
+      "cc": {
+        "rmse_pct": 1.0896757608536949,
+        "max_pct": 1.8046927258771133,
+        "final_pct": 1.8046927258771133,
+        "t_conv_s": 0
+      }
+    }
+  },
+  "figures": {
+    "hppc": "outputs/figures/01_hppc_tanilama.png",
+    "soc": "outputs/figures/02_soc_kestirimi.png",
+    "robust": "outputs/figures/03_dayaniklilik.png"
+  },
+  "runtime_s": 2.3
+}

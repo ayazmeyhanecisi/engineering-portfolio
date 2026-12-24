@@ -1,0 +1,1535 @@
+{
+  "generated": "2026-12-24 12:33",
+  "params": {
+    "materials": {
+      "al6061": {
+        "key": "al6061",
+        "name": "Al 6061-T6 (CNC)",
+        "E": 68900,
+        "sigma_y": 276,
+        "rho": 2.7e-06,
+        "nu": 0.33,
+        "k_proc": 1.0,
+        "min_wall": 1.5,
+        "process": "CNC freze"
+      },
+      "petg": {
+        "key": "petg",
+        "name": "PETG (FDM)",
+        "E": 2000,
+        "sigma_y": 50,
+        "rho": 1.27e-06,
+        "nu": 0.38,
+        "k_proc": 0.6,
+        "min_wall": 1.6,
+        "process": "FDM 3D baskı"
+      },
+      "pacf": {
+        "key": "pacf",
+        "name": "PA12-CF (FDM)",
+        "E": 4500,
+        "sigma_y": 60,
+        "rho": 1.15e-06,
+        "nu": 0.35,
+        "k_proc": 0.6,
+        "min_wall": 1.6,
+        "process": "FDM 3D baskı"
+      }
+    },
+    "loads": {
+      "T_max": 12.0,
+      "Q_max": 150.0,
+      "n": 2.0,
+      "m_motor": 0.036,
+      "SF": 1.5,
+      "SF_buckling": 2.0
+    },
+    "requirements": {
+      "tilt_max_deg": 1.0,
+      "f1_min": 150.0
+    },
+    "geometry": {
+      "L": 80.0,
+      "L_root": 15.0,
+      "D_pad": 30.0,
+      "D_motor": 28.0,
+      "motor_clearance": 0.5,
+      "w_root_min": 20.0,
+      "motor_bolt_a": 16.0,
+      "motor_bolt_b": 19.0,
+      "d_bolt": 3.2,
+      "d_shaft": 8.0,
+      "root_bolt_pitch": 8.0
+    },
+    "bounds_T": {
+      "w": [
+        10.0,
+        30.0
+      ],
+      "t": [
+        1.5,
+        6.0
+      ],
+      "b": [
+        1.5,
+        6.0
+      ],
+      "h": [
+        0.0,
+        20.0
+      ],
+      "tp": [
+        2.5,
+        8.0
+      ]
+    },
+    "bounds_rect": {
+      "w": [
+        6.0,
+        30.0
+      ],
+      "t": [
+        1.5,
+        25.0
+      ],
+      "tp": [
+        2.5,
+        8.0
+      ]
+    }
+  },
+  "results": {
+    "al6061": {
+      "name": "Al 6061-T6 (CNC)",
+      "process": "CNC freze",
+      "T": {
+        "x": {
+          "w": 10.0,
+          "t": 1.5,
+          "b": 1.9,
+          "h": 5.6,
+          "tp": 2.5
+        },
+        "mass_g": 14.144860592714325,
+        "mass_model_g": 14.125813101248774,
+        "mass_parts_g": {
+          "beam": 4.4676654749999996,
+          "pad": 4.215496201835674,
+          "root": 5.442651424413101,
+          "total": 14.125813101248774
+        },
+        "model_eval": {
+          "x": {
+            "w": 10.0,
+            "t": 1.5,
+            "b": 1.9,
+            "h": 5.6,
+            "tp": 2.5
+          },
+          "A_root_mm2": 25.64,
+          "Iy_root_mm4": 109.06450551222046,
+          "Iz_root_mm4": 128.20086666666666,
+          "ybar_root_mm": 2.223166926677067,
+          "marks": {
+            "Lb": 65.0,
+            "flange_ramp_start": 64.0,
+            "rib_end": 65.5,
+            "rib_taper_start": 60.9,
+            "t_pad": 2.5
+          },
+          "F_design_N": 24.0,
+          "Q_design_Nmm": 300.0,
+          "delta_motor_mm": 0.6430046713232195,
+          "tilt_deg": 0.8062497495305516,
+          "pad_extra_delta_mm": 0.09287402327201257,
+          "pad_extra_tilt_deg": 0.21047022065953166,
+          "sigma_nominal_MPa": 88.07611523784348,
+          "Kt": 1.1189700412680548,
+          "sigma_max_MPa": 98.55453430241967,
+          "x_sigma_max_mm": 0.0,
+          "sigma_allow_MPa": 184.0,
+          "SF_yield": 2.8004799774415225,
+          "sigma_rib_MPa": 85.85304134286721,
+          "sigma_cr_rib_MPa": 3111.2245388757988,
+          "buckling_ratio": 18.11947771570869,
+          "f1_Hz": 151.3592194725577,
+          "k_N_per_m": 37324.76771997805,
+          "m_eff_kg": 0.04126858877808567,
+          "mass_kg": 0.014125813101248774,
+          "mass_parts_kg": {
+            "beam": 0.004467665474999999,
+            "pad": 0.004215496201835674,
+            "root": 0.005442651424413101,
+            "total": 0.014125813101248774
+          },
+          "checks": {
+            "stress": true,
+            "tilt": true,
+            "frequency": true,
+            "buckling": true
+          }
+        },
+        "fem": {
+          "h_mm": 2.5,
+          "n_elements": 8922,
+          "n_dofs": 49743,
+          "load_area_mm2": 100.02834715270905,
+          "reaction_z_N": -24.000000000716344,
+          "F_N": 24.0,
+          "rel_residual": 3.024452282939844e-09,
+          "solve_time_s": 23.1,
+          "tilt_deg": 0.8033238342644581,
+          "tilt_mag_deg": 0.8033244620793086,
+          "delta_motor_mm": 0.6384465105577055,
+          "sigma_xx_mid_bottom_MPa": 22.627468301044217,
+          "sigma_xx_mid_top_MPa": -50.44908158384565,
+          "vm_max_MPa": 96.1368073904399,
+          "vm_max_beam_x_gt_5mm_MPa": 96.1368073904399,
+          "x_of_vm_max_mm": 65.3
+        },
+        "fem_acceptance": {
+          "tilt_deg": 0.8033244620793086,
+          "f1_Hz": 151.8985697609893,
+          "sigma_MPa": 98.35988128541617,
+          "sigma_allow_MPa": 184.0,
+          "SF_yield": 2.806022093490698,
+          "ok": {
+            "tilt": true,
+            "frequency": true,
+            "stress": true
+          }
+        },
+        "calibration": {
+          "c_d": 4166.028778282334,
+          "c_t": 164.77678697451088,
+          "Kt": 1.1189700412680548
+        },
+        "iterations": 2,
+        "accepted": true,
+        "active_constraints": [
+          "frequency"
+        ],
+        "history": [
+          {
+            "iter": 1,
+            "x": [
+              10.0,
+              1.5,
+              1.9,
+              5.3,
+              2.5
+            ],
+            "mass_g_cad": 13.820933455767301,
+            "acceptance": {
+              "tilt_deg": 0.881242281772484,
+              "f1_Hz": 143.47744168189706,
+              "sigma_MPa": 107.01955334653611,
+              "sigma_allow_MPa": 184.0,
+              "SF_yield": 2.578967967716091,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 0.0,
+              "c_t": 0.0,
+              "Kt": 1.0
+            }
+          },
+          {
+            "iter": 2,
+            "x": [
+              10.0,
+              1.5,
+              1.9,
+              5.6,
+              2.5
+            ],
+            "mass_g_cad": 14.144860592714325,
+            "acceptance": {
+              "tilt_deg": 0.8033244620793086,
+              "f1_Hz": 151.8985697609893,
+              "sigma_MPa": 98.35988128541617,
+              "sigma_allow_MPa": 184.0,
+              "SF_yield": 2.806022093490698,
+              "ok": {
+                "tilt": true,
+                "frequency": true,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 4166.028778282334,
+              "c_t": 164.77678697451088,
+              "Kt": 1.1189700412680548
+            }
+          }
+        ],
+        "optimizer_check": {
+          "mass_cont_g": 13.675488316473846,
+          "de_mass_g": 13.67486406368299,
+          "slsqp_vs_de_pct": 0.004564965238030807
+        },
+        "files": {
+          "step": "outputs/cad/braket_al6061_T.step",
+          "stl": "outputs/cad/braket_al6061_T.stl"
+        }
+      },
+      "rect": {
+        "x": {
+          "w": 6.9,
+          "t": 5.8,
+          "b": 5.8,
+          "h": 0.0,
+          "tp": 5.8
+        },
+        "mass_g": 21.262488835462293,
+        "mass_model_g": 21.24808310256806,
+        "mass_parts_g": {
+          "beam": 7.023509999999999,
+          "pad": 9.778463488258764,
+          "root": 4.446109614309293,
+          "total": 21.24808310256806
+        },
+        "model_eval": {
+          "x": {
+            "w": 6.9,
+            "t": 5.8,
+            "b": 5.8,
+            "h": 0.0,
+            "tp": 5.8
+          },
+          "A_root_mm2": 40.02,
+          "Iy_root_mm4": 112.18939999999999,
+          "Iz_root_mm4": 158.77935000000002,
+          "ybar_root_mm": 2.9,
+          "marks": {
+            "Lb": 65.0,
+            "flange_ramp_start": 65.0,
+            "rib_end": 65.5,
+            "rib_taper_start": null,
+            "t_pad": 5.8
+          },
+          "F_design_N": 24.0,
+          "Q_design_Nmm": 300.0,
+          "delta_motor_mm": 0.5604081405024552,
+          "tilt_deg": 0.5832495281886289,
+          "pad_extra_delta_mm": 0.034007216942966455,
+          "pad_extra_tilt_deg": 0.03399987280536996,
+          "sigma_nominal_MPa": 56.148837125665054,
+          "Kt": 1.8491811008866188,
+          "sigma_max_MPa": 103.82936844954075,
+          "x_sigma_max_mm": 0.0,
+          "sigma_allow_MPa": 184.0,
+          "SF_yield": 2.6582074428597835,
+          "sigma_rib_MPa": null,
+          "sigma_cr_rib_MPa": null,
+          "buckling_ratio": null,
+          "f1_Hz": 151.22675622999498,
+          "k_N_per_m": 42825.93036297062,
+          "m_eff_kg": 0.047434005131115904,
+          "mass_kg": 0.02124808310256806,
+          "mass_parts_kg": {
+            "beam": 0.007023509999999999,
+            "pad": 0.009778463488258764,
+            "root": 0.004446109614309293,
+            "total": 0.02124808310256806
+          },
+          "checks": {
+            "stress": true,
+            "tilt": true,
+            "frequency": true,
+            "buckling": true
+          }
+        },
+        "fem": {
+          "h_mm": 2.5,
+          "n_elements": 10732,
+          "n_dofs": 56862,
+          "load_area_mm2": 232.33759699509366,
+          "reaction_z_N": -23.999999999173255,
+          "F_N": 24.0,
+          "rel_residual": 6.4544894377453704e-09,
+          "solve_time_s": 22.7,
+          "tilt_deg": 0.5897055777014295,
+          "tilt_mag_deg": 0.5897060068924942,
+          "delta_motor_mm": 0.5691283401631246,
+          "sigma_xx_mid_bottom_MPa": 28.94099414567429,
+          "sigma_xx_mid_top_MPa": -28.955707345870515,
+          "vm_max_MPa": 86.02590707273156,
+          "vm_max_beam_x_gt_5mm_MPa": 44.32324047508785,
+          "x_of_vm_max_mm": 0.3731290167601364
+        },
+        "fem_acceptance": {
+          "tilt_deg": 0.5897060068924942,
+          "f1_Hz": 150.06373386500573,
+          "sigma_MPa": 92.54438696322109,
+          "sigma_allow_MPa": 184.0,
+          "SF_yield": 2.9823526748271365,
+          "ok": {
+            "tilt": true,
+            "frequency": true,
+            "stress": true
+          }
+        },
+        "calibration": {
+          "c_d": 19048.59958870547,
+          "c_t": 332.38898308284234,
+          "Kt": 1.8491811008866188
+        },
+        "iterations": 2,
+        "accepted": true,
+        "active_constraints": [
+          "frequency"
+        ],
+        "history": [
+          {
+            "iter": 1,
+            "x": [
+              7.5,
+              5.5,
+              5.5,
+              0.0,
+              2.6
+            ],
+            "mass_g_cad": 20.74576356856277,
+            "acceptance": {
+              "tilt_deg": 0.6324646010514848,
+              "f1_Hz": 145.91047474868333,
+              "sigma_MPa": 99.71379077559823,
+              "sigma_allow_MPa": 184.0,
+              "SF_yield": 2.767922048226274,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 0.0,
+              "c_t": 0.0,
+              "Kt": 1.0
+            }
+          },
+          {
+            "iter": 2,
+            "x": [
+              6.9,
+              5.8,
+              5.8,
+              0.0,
+              5.8
+            ],
+            "mass_g_cad": 21.262488835462293,
+            "acceptance": {
+              "tilt_deg": 0.5897060068924942,
+              "f1_Hz": 150.06373386500573,
+              "sigma_MPa": 92.54438696322109,
+              "sigma_allow_MPa": 184.0,
+              "SF_yield": 2.9823526748271365,
+              "ok": {
+                "tilt": true,
+                "frequency": true,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 19048.59958870547,
+              "c_t": 332.38898308284234,
+              "Kt": 1.8491811008866188
+            }
+          }
+        ],
+        "optimizer_check": {
+          "mass_cont_g": 20.634112783370814,
+          "de_mass_g": 20.628550723277066,
+          "slsqp_vs_de_pct": 0.026962922254503644
+        },
+        "files": {
+          "step": "outputs/cad/braket_al6061_rect.step",
+          "stl": "outputs/cad/braket_al6061_rect.stl"
+        }
+      },
+      "reduction_pct": 33.47504752537224
+    },
+    "petg": {
+      "name": "PETG (FDM)",
+      "process": "FDM 3D baskı",
+      "T": {
+        "x": {
+          "w": 10.0,
+          "t": 4.9,
+          "b": 3.7,
+          "h": 20.0,
+          "tp": 8.0
+        },
+        "mass_g": 24.911855713949194,
+        "mass_model_g": 24.883133059896984,
+        "mass_parts_g": {
+          "beam": 9.560162966250001,
+          "pad": 6.344724606207474,
+          "root": 8.978245487439514,
+          "total": 24.883133059896984
+        },
+        "model_eval": {
+          "x": {
+            "w": 10.0,
+            "t": 4.9,
+            "b": 3.7,
+            "h": 20.0,
+            "tp": 8.0
+          },
+          "A_root_mm2": 123.0,
+          "Iy_root_mm4": 7134.130792682927,
+          "Iz_root_mm4": 492.755,
+          "ybar_root_mm": 9.940243902439025,
+          "marks": {
+            "Lb": 65.0,
+            "flange_ramp_start": 61.9,
+            "rib_end": 65.5,
+            "rib_taper_start": 48.6,
+            "t_pad": 8.0
+          },
+          "F_design_N": 24.0,
+          "Q_design_Nmm": 300.0,
+          "delta_motor_mm": 0.6028766105790575,
+          "tilt_deg": 0.8329573855122436,
+          "pad_extra_delta_mm": 0.2766390860629056,
+          "pad_extra_tilt_deg": 0.4121637655160862,
+          "sigma_nominal_MPa": 5.99857212098443,
+          "Kt": 2.4007049936694163,
+          "sigma_max_MPa": 14.400802045733462,
+          "x_sigma_max_mm": 61.9125,
+          "sigma_allow_MPa": 20.0,
+          "SF_yield": 2.083217303086818,
+          "sigma_rib_MPa": 4.026101082527999,
+          "sigma_cr_rib_MPa": 27.964696220312327,
+          "buckling_ratio": 3.4729252503955044,
+          "f1_Hz": 150.36712996066635,
+          "k_N_per_m": 39809.14100639635,
+          "m_eff_kg": 0.04459819159110926,
+          "mass_kg": 0.024883133059896985,
+          "mass_parts_kg": {
+            "beam": 0.00956016296625,
+            "pad": 0.0063447246062074735,
+            "root": 0.008978245487439513,
+            "total": 0.024883133059896985
+          },
+          "checks": {
+            "stress": true,
+            "tilt": true,
+            "frequency": true,
+            "buckling": true
+          }
+        },
+        "fem": {
+          "h_mm": 2.5,
+          "n_elements": 23201,
+          "n_dofs": 116028,
+          "load_area_mm2": 319.2937035835493,
+          "reaction_z_N": -23.999999999990724,
+          "F_N": 24.0,
+          "rel_residual": 3.3607876120049306e-10,
+          "solve_time_s": 94.3,
+          "tilt_deg": 0.8128769708741252,
+          "tilt_mag_deg": 0.8128936589824365,
+          "delta_motor_mm": 0.5865292066551022,
+          "sigma_xx_mid_bottom_MPa": 1.5562603511480666,
+          "sigma_xx_mid_top_MPa": -2.37424119515338,
+          "vm_max_MPa": 12.247678224122392,
+          "vm_max_beam_x_gt_5mm_MPa": 10.423688874562238,
+          "x_of_vm_max_mm": 0.855557991308256
+        },
+        "fem_acceptance": {
+          "tilt_deg": 0.8128936589824365,
+          "f1_Hz": 152.44820198600758,
+          "sigma_MPa": 13.65212347499342,
+          "sigma_allow_MPa": 20.0,
+          "SF_yield": 2.1974603478316737,
+          "ok": {
+            "tilt": true,
+            "frequency": true,
+            "stress": true
+          }
+        },
+        "calibration": {
+          "c_d": 11803.267672017306,
+          "c_t": 306.92756333540564,
+          "Kt": 2.4007049936694163
+        },
+        "iterations": 4,
+        "accepted": true,
+        "active_constraints": [
+          "frequency"
+        ],
+        "history": [
+          {
+            "iter": 1,
+            "x": [
+              17.7,
+              1.6,
+              2.8,
+              20.0,
+              4.2
+            ],
+            "mass_g_cad": 17.723334017265692,
+            "acceptance": {
+              "tilt_deg": 2.422308674320494,
+              "f1_Hz": 112.1058074720942,
+              "sigma_MPa": 31.509945073758303,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 0.9520803647793155,
+              "ok": {
+                "tilt": false,
+                "frequency": false,
+                "stress": false
+              }
+            },
+            "cal_used": {
+              "c_d": 0.0,
+              "c_t": 0.0,
+              "Kt": 1.0
+            }
+          },
+          {
+            "iter": 2,
+            "x": [
+              12.8,
+              2.5,
+              3.0,
+              20.0,
+              6.9
+            ],
+            "mass_g_cad": 20.91842699669914,
+            "acceptance": {
+              "tilt_deg": 1.1466704841458055,
+              "f1_Hz": 132.35351796110592,
+              "sigma_MPa": 15.966213254770627,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 1.8789677628185346,
+              "ok": {
+                "tilt": false,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 3345.0586063516325,
+              "c_t": 157.2817806786804,
+              "Kt": 2.126325513391689
+            }
+          },
+          {
+            "iter": 3,
+            "x": [
+              10.0,
+              3.9,
+              3.2,
+              20.0,
+              8.0
+            ],
+            "mass_g_cad": 23.084357406019908,
+            "acceptance": {
+              "tilt_deg": 0.9160854287764014,
+              "f1_Hz": 142.19245110946554,
+              "sigma_MPa": 14.208918403397112,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 2.111350009077926,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 8573.146908965511,
+              "c_t": 252.23524336511585,
+              "Kt": 2.3316754420155785
+            }
+          },
+          {
+            "iter": 4,
+            "x": [
+              10.0,
+              4.9,
+              3.7,
+              20.0,
+              8.0
+            ],
+            "mass_g_cad": 24.911855713949194,
+            "acceptance": {
+              "tilt_deg": 0.8128936589824365,
+              "f1_Hz": 152.44820198600758,
+              "sigma_MPa": 13.65212347499342,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 2.1974603478316737,
+              "ok": {
+                "tilt": true,
+                "frequency": true,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 11803.267672017306,
+              "c_t": 306.92756333540564,
+              "Kt": 2.4007049936694163
+            }
+          }
+        ],
+        "optimizer_check": {
+          "mass_cont_g": 17.419460598755105,
+          "de_mass_g": 17.417618537005822,
+          "slsqp_vs_de_pct": 0.010575853095928345
+        },
+        "files": {
+          "step": "outputs/cad/braket_petg_T.step",
+          "stl": "outputs/cad/braket_petg_T.stl"
+        }
+      },
+      "rect": {
+        "x": {
+          "w": 6.6,
+          "t": 23.5,
+          "b": 23.5,
+          "h": 0.0,
+          "tp": 4.4
+        },
+        "mass_g": 39.93686296986886,
+        "mass_model_g": 39.91285265301045,
+        "mass_parts_g": {
+          "beam": 12.803505,
+          "pad": 18.635903116671955,
+          "root": 8.473444536338496,
+          "total": 39.91285265301045
+        },
+        "model_eval": {
+          "x": {
+            "w": 6.6,
+            "t": 23.5,
+            "b": 23.5,
+            "h": 0.0,
+            "tp": 4.4
+          },
+          "A_root_mm2": 155.1,
+          "Iy_root_mm4": 7137.831249999999,
+          "Iz_root_mm4": 563.013,
+          "ybar_root_mm": 11.75,
+          "marks": {
+            "Lb": 65.0,
+            "flange_ramp_start": 65.0,
+            "rib_end": 65.5,
+            "rib_taper_start": null,
+            "t_pad": 23.5
+          },
+          "F_design_N": 24.0,
+          "Q_design_Nmm": 300.0,
+          "delta_motor_mm": 0.4618546887006243,
+          "tilt_deg": 0.41535233801357135,
+          "pad_extra_delta_mm": 0.17682413407662695,
+          "pad_extra_tilt_deg": 0.11794986986756412,
+          "sigma_nominal_MPa": 4.919020236523015,
+          "Kt": 3.9767681658773957,
+          "sigma_max_MPa": 19.561803083911425,
+          "x_sigma_max_mm": 0.0,
+          "sigma_allow_MPa": 20.0,
+          "SF_yield": 1.5336009605716487,
+          "sigma_rib_MPa": null,
+          "sigma_cr_rib_MPa": null,
+          "buckling_ratio": null,
+          "f1_Hz": 151.098040994357,
+          "k_N_per_m": 51964.39613403357,
+          "m_eff_kg": 0.05765387215238624,
+          "mass_kg": 0.03991285265301045,
+          "mass_parts_kg": {
+            "beam": 0.012803505,
+            "pad": 0.018635903116671956,
+            "root": 0.008473444536338496,
+            "total": 0.03991285265301045
+          },
+          "checks": {
+            "stress": true,
+            "tilt": true,
+            "frequency": true,
+            "buckling": true
+          }
+        },
+        "fem": {
+          "h_mm": 2.5,
+          "n_elements": 39817,
+          "n_dofs": 189330,
+          "load_area_mm2": 937.5325441178302,
+          "reaction_z_N": -24.00000000009238,
+          "F_N": 24.0,
+          "rel_residual": 8.210715892105835e-10,
+          "solve_time_s": 222.4,
+          "tilt_deg": 0.4192216271883519,
+          "tilt_mag_deg": 0.4192216277148945,
+          "delta_motor_mm": 0.46773185753085605,
+          "sigma_xx_mid_bottom_MPa": 1.8666390168125053,
+          "sigma_xx_mid_top_MPa": -1.8722375516792429,
+          "vm_max_MPa": 13.975289673965156,
+          "vm_max_beam_x_gt_5mm_MPa": 3.1577816528557174,
+          "x_of_vm_max_mm": -0.06655709858903802
+        },
+        "fem_acceptance": {
+          "tilt_deg": 0.4192216277148945,
+          "f1_Hz": 150.1457475773155,
+          "sigma_MPa": 15.733686016500764,
+          "sigma_allow_MPa": 20.0,
+          "SF_yield": 1.906736919024403,
+          "ok": {
+            "tilt": true,
+            "frequency": true,
+            "stress": true
+          }
+        },
+        "calibration": {
+          "c_d": 191233.45908580875,
+          "c_t": 2226.369144487627,
+          "Kt": 3.9767681658773957
+        },
+        "iterations": 4,
+        "accepted": true,
+        "active_constraints": [
+          "stress",
+          "frequency"
+        ],
+        "history": [
+          {
+            "iter": 1,
+            "x": [
+              7.7,
+              18.5,
+              18.5,
+              0.0,
+              5.6
+            ],
+            "mass_g_cad": 33.13074554602747,
+            "acceptance": {
+              "tilt_deg": 0.6565537167586791,
+              "f1_Hz": 128.3114400510214,
+              "sigma_MPa": 17.692113101063317,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 1.695670823978452,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 0.0,
+              "c_t": 0.0,
+              "Kt": 1.0
+            }
+          },
+          {
+            "iter": 2,
+            "x": [
+              6.9,
+              21.5,
+              21.5,
+              0.0,
+              4.8
+            ],
+            "mass_g_cad": 37.07357967128338,
+            "acceptance": {
+              "tilt_deg": 0.499428120359399,
+              "f1_Hz": 141.23289857291866,
+              "sigma_MPa": 14.75646025959173,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 2.0330078807686918,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 100337.34628764358,
+              "c_t": 1234.4985746664622,
+              "Kt": 3.671856999425726
+            }
+          },
+          {
+            "iter": 3,
+            "x": [
+              6.3,
+              23.0,
+              23.0,
+              0.0,
+              5.1
+            ],
+            "mass_g_cad": 38.514472926787754,
+            "acceptance": {
+              "tilt_deg": 0.458140423406722,
+              "f1_Hz": 144.94788143491178,
+              "sigma_MPa": 15.718125796602207,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 1.9086245006694826,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 156396.41332152326,
+              "c_t": 1849.5581670101044,
+              "Kt": 3.671856999425726
+            }
+          },
+          {
+            "iter": 4,
+            "x": [
+              6.6,
+              23.5,
+              23.5,
+              0.0,
+              4.4
+            ],
+            "mass_g_cad": 39.93686296986886,
+            "acceptance": {
+              "tilt_deg": 0.4192216277148945,
+              "f1_Hz": 150.1457475773155,
+              "sigma_MPa": 15.733686016500764,
+              "sigma_allow_MPa": 20.0,
+              "SF_yield": 1.906736919024403,
+              "ok": {
+                "tilt": true,
+                "frequency": true,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 191233.45908580875,
+              "c_t": 2226.369144487627,
+              "Kt": 3.9767681658773957
+            }
+          }
+        ],
+        "optimizer_check": {
+          "mass_cont_g": 32.98259673536233,
+          "de_mass_g": 32.967382259955,
+          "slsqp_vs_de_pct": 0.046150086431967136
+        },
+        "files": {
+          "step": "outputs/cad/braket_petg_rect.step",
+          "stl": "outputs/cad/braket_petg_rect.stl"
+        }
+      },
+      "reduction_pct": 37.621901518042556
+    },
+    "pacf": {
+      "name": "PA12-CF (FDM)",
+      "process": "FDM 3D baskı",
+      "T": {
+        "x": {
+          "w": 14.8,
+          "t": 1.6,
+          "b": 2.8,
+          "h": 16.0,
+          "tp": 5.3
+        },
+        "mass_g": 14.598952730211515,
+        "mass_model_g": 14.541849822321664,
+        "mass_parts_g": {
+          "beam": 4.989148883333332,
+          "pad": 3.806260415768657,
+          "root": 5.7464405232196745,
+          "total": 14.541849822321664
+        },
+        "model_eval": {
+          "x": {
+            "w": 14.8,
+            "t": 1.6,
+            "b": 2.8,
+            "h": 16.0,
+            "tp": 5.3
+          },
+          "A_root_mm2": 68.48,
+          "Iy_root_mm4": 2160.453702180685,
+          "Iz_root_mm4": 461.5082666666667,
+          "ybar_root_mm": 6.557009345794392,
+          "marks": {
+            "Lb": 65.0,
+            "flange_ramp_start": 61.3,
+            "rib_end": 65.5,
+            "rib_taper_start": 53.2,
+            "t_pad": 5.3
+          },
+          "F_design_N": 24.0,
+          "Q_design_Nmm": 300.0,
+          "delta_motor_mm": 0.6491714203298964,
+          "tilt_deg": 0.9598949363240901,
+          "pad_extra_delta_mm": 0.1957007041936621,
+          "pad_extra_tilt_deg": 0.41201489951900183,
+          "sigma_nominal_MPa": 10.723989841124379,
+          "Kt": 2.212814497869563,
+          "sigma_max_MPa": 23.73020019544594,
+          "x_sigma_max_mm": 0.0,
+          "sigma_allow_MPa": 24.0,
+          "SF_yield": 1.5170542053374148,
+          "sigma_rib_MPa": 9.81393030300704,
+          "sigma_cr_rib_MPa": 54.89703836877292,
+          "buckling_ratio": 2.79689363352989,
+          "f1_Hz": 151.16387972333487,
+          "k_N_per_m": 36970.20424559612,
+          "m_eff_kg": 0.04098227408112579,
+          "mass_kg": 0.014541849822321665,
+          "mass_parts_kg": {
+            "beam": 0.004989148883333332,
+            "pad": 0.003806260415768657,
+            "root": 0.005746440523219674,
+            "total": 0.014541849822321665
+          },
+          "checks": {
+            "stress": true,
+            "tilt": true,
+            "frequency": true,
+            "buckling": true
+          }
+        },
+        "fem": {
+          "h_mm": 2.5,
+          "n_elements": 17951,
+          "n_dofs": 92463,
+          "load_area_mm2": 211.68839656658244,
+          "reaction_z_N": -24.00000000042788,
+          "F_N": 24.0,
+          "rel_residual": 4.933327921188351e-10,
+          "solve_time_s": 64.0,
+          "tilt_deg": 0.9600856411630023,
+          "tilt_mag_deg": 0.9600950888926059,
+          "delta_motor_mm": 0.6557837679183187,
+          "sigma_xx_mid_bottom_MPa": 3.4254542061171565,
+          "sigma_xx_mid_top_MPa": -5.794899896239392,
+          "vm_max_MPa": 23.07884435410314,
+          "vm_max_beam_x_gt_5mm_MPa": 23.07884435410314,
+          "x_of_vm_max_mm": 65.2655612244898
+        },
+        "fem_acceptance": {
+          "tilt_deg": 0.9600950888926059,
+          "f1_Hz": 150.3998469815551,
+          "sigma_MPa": 23.589687998844056,
+          "sigma_allow_MPa": 24.0,
+          "SF_yield": 1.5260905528620843,
+          "ok": {
+            "tilt": true,
+            "frequency": true,
+            "stress": true
+          }
+        },
+        "calibration": {
+          "c_d": 5462.8750759199675,
+          "c_t": 200.73318243389807,
+          "Kt": 2.212814497869563
+        },
+        "iterations": 3,
+        "accepted": true,
+        "active_constraints": [
+          "stress",
+          "frequency"
+        ],
+        "history": [
+          {
+            "iter": 1,
+            "x": [
+              13.8,
+              1.6,
+              2.9,
+              14.0,
+              3.4
+            ],
+            "mass_g_cad": 12.042245433492287,
+            "acceptance": {
+              "tilt_deg": 2.0466728493877366,
+              "f1_Hz": 120.84736137571777,
+              "sigma_MPa": 44.81244302943779,
+              "sigma_allow_MPa": 24.0,
+              "SF_yield": 0.8033483016391497,
+              "ok": {
+                "tilt": false,
+                "frequency": false,
+                "stress": false
+              }
+            },
+            "cal_used": {
+              "c_d": 0.0,
+              "c_t": 0.0,
+              "Kt": 1.0
+            }
+          },
+          {
+            "iter": 2,
+            "x": [
+              13.8,
+              1.6,
+              2.7,
+              15.3,
+              5.1
+            ],
+            "mass_g_cad": 13.843156459276633,
+            "acceptance": {
+              "tilt_deg": 1.1002761446963907,
+              "f1_Hz": 140.99500682208676,
+              "sigma_MPa": 26.050549964456977,
+              "sigma_allow_MPa": 24.0,
+              "SF_yield": 1.381928598402641,
+              "ok": {
+                "tilt": false,
+                "frequency": false,
+                "stress": false
+              }
+            },
+            "cal_used": {
+              "c_d": 2795.239506954808,
+              "c_t": 147.59818497095483,
+              "Kt": 1.9417933514461763
+            }
+          },
+          {
+            "iter": 3,
+            "x": [
+              14.8,
+              1.6,
+              2.8,
+              16.0,
+              5.3
+            ],
+            "mass_g_cad": 14.598952730211515,
+            "acceptance": {
+              "tilt_deg": 0.9600950888926059,
+              "f1_Hz": 150.3998469815551,
+              "sigma_MPa": 23.589687998844056,
+              "sigma_allow_MPa": 24.0,
+              "SF_yield": 1.5260905528620843,
+              "ok": {
+                "tilt": true,
+                "frequency": true,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 5462.8750759199675,
+              "c_t": 200.73318243389807,
+              "Kt": 2.212814497869563
+            }
+          }
+        ],
+        "optimizer_check": {
+          "mass_cont_g": 11.939719284699626,
+          "de_mass_g": 11.938570092317372,
+          "slsqp_vs_de_pct": 0.009625879593348388
+        },
+        "files": {
+          "step": "outputs/cad/braket_pacf_T.step",
+          "stl": "outputs/cad/braket_pacf_T.stl"
+        }
+      },
+      "rect": {
+        "x": {
+          "w": 7.6,
+          "t": 14.7,
+          "b": 14.7,
+          "h": 0.0,
+          "tp": 5.8
+        },
+        "mass_g": 23.727340631480335,
+        "mass_model_g": 23.70652391436226,
+        "mass_parts_g": {
+          "beam": 8.351069999999998,
+          "pad": 10.55587006826401,
+          "root": 4.799583846098251,
+          "total": 23.70652391436226
+        },
+        "model_eval": {
+          "x": {
+            "w": 7.6,
+            "t": 14.7,
+            "b": 14.7,
+            "h": 0.0,
+            "tp": 5.8
+          },
+          "A_root_mm2": 111.71999999999998,
+          "Iy_root_mm4": 2011.7978999999996,
+          "Iz_root_mm4": 537.7455999999999,
+          "ybar_root_mm": 7.35,
+          "marks": {
+            "Lb": 65.0,
+            "flange_ramp_start": 65.0,
+            "rib_end": 65.5,
+            "rib_taper_start": null,
+            "t_pad": 14.7
+          },
+          "F_design_N": 24.0,
+          "Q_design_Nmm": 300.0,
+          "delta_motor_mm": 0.547627578360633,
+          "tilt_deg": 0.5439992282149126,
+          "pad_extra_delta_mm": 0.09816780796211426,
+          "pad_extra_tilt_deg": 0.07503040055645066,
+          "sigma_nominal_MPa": 9.134582658887515,
+          "Kt": 2.5795253421831785,
+          "sigma_max_MPa": 23.562887458867348,
+          "x_sigma_max_mm": 0.0,
+          "sigma_allow_MPa": 24.0,
+          "SF_yield": 1.527826335496596,
+          "sigma_rib_MPa": null,
+          "sigma_cr_rib_MPa": null,
+          "buckling_ratio": null,
+          "f1_Hz": 151.25275498841447,
+          "k_N_per_m": 43825.40424981138,
+          "m_eff_kg": 0.04852433656826401,
+          "mass_kg": 0.02370652391436226,
+          "mass_parts_kg": {
+            "beam": 0.008351069999999999,
+            "pad": 0.01055587006826401,
+            "root": 0.004799583846098251,
+            "total": 0.02370652391436226
+          },
+          "checks": {
+            "stress": true,
+            "tilt": true,
+            "frequency": true,
+            "buckling": true
+          }
+        },
+        "fem": {
+          "h_mm": 2.5,
+          "n_elements": 24819,
+          "n_dofs": 121197,
+          "load_area_mm2": 587.2156447559679,
+          "reaction_z_N": -23.9999999997154,
+          "F_N": 24.0,
+          "rel_residual": 1.2095103922660772e-09,
+          "solve_time_s": 88.9,
+          "tilt_deg": 0.5496998891158766,
+          "tilt_mag_deg": 0.5496998974036932,
+          "delta_motor_mm": 0.5569111743624933,
+          "sigma_xx_mid_bottom_MPa": 4.135556903852738,
+          "sigma_xx_mid_top_MPa": -4.136281364778599,
+          "vm_max_MPa": 18.229727591844814,
+          "vm_max_beam_x_gt_5mm_MPa": 6.727889032362456,
+          "x_of_vm_max_mm": 0.6817630993481414
+        },
+        "fem_acceptance": {
+          "tilt_deg": 0.5496998974036932,
+          "f1_Hz": 149.98678060180862,
+          "sigma_MPa": 20.34968914987523,
+          "sigma_allow_MPa": 24.0,
+          "SF_yield": 1.7690687919044075,
+          "ok": {
+            "tilt": true,
+            "frequency": true,
+            "stress": true
+          }
+        },
+        "calibration": {
+          "c_d": 58468.55622210732,
+          "c_t": 779.9520589438416,
+          "Kt": 2.5795253421831785
+        },
+        "iterations": 2,
+        "accepted": true,
+        "active_constraints": [
+          "stress",
+          "frequency"
+        ],
+        "history": [
+          {
+            "iter": 1,
+            "x": [
+              7.5,
+              13.7,
+              13.7,
+              0.0,
+              2.6
+            ],
+            "mass_g_cad": 22.010067678296732,
+            "acceptance": {
+              "tilt_deg": 0.679754465023397,
+              "f1_Hz": 136.5844662730623,
+              "sigma_MPa": 23.44584647873282,
+              "sigma_allow_MPa": 24.0,
+              "SF_yield": 1.5354531998942653,
+              "ok": {
+                "tilt": true,
+                "frequency": false,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 0.0,
+              "c_t": 0.0,
+              "Kt": 1.0
+            }
+          },
+          {
+            "iter": 2,
+            "x": [
+              7.6,
+              14.7,
+              14.7,
+              0.0,
+              5.8
+            ],
+            "mass_g_cad": 23.727340631480335,
+            "acceptance": {
+              "tilt_deg": 0.5496998974036932,
+              "f1_Hz": 149.98678060180862,
+              "sigma_MPa": 20.34968914987523,
+              "sigma_allow_MPa": 24.0,
+              "SF_yield": 1.7690687919044075,
+              "ok": {
+                "tilt": true,
+                "frequency": true,
+                "stress": true
+              }
+            },
+            "cal_used": {
+              "c_d": 58468.55622210732,
+              "c_t": 779.9520589438416,
+              "Kt": 2.5795253421831785
+            }
+          }
+        ],
+        "optimizer_check": {
+          "mass_cont_g": 21.929242161191514,
+          "de_mass_g": 21.92290993900641,
+          "slsqp_vs_de_pct": 0.02888404049791727
+        },
+        "files": {
+          "step": "outputs/cad/braket_pacf_rect.step",
+          "stl": "outputs/cad/braket_pacf_rect.stl"
+        }
+      },
+      "reduction_pct": 38.47202281556028
+    }
+  },
+  "validation": {
+    "design": "petg",
+    "x": [
+      10.0,
+      4.9,
+      3.7,
+      20.0,
+      8.0
+    ],
+    "convergence": [
+      {
+        "h_mm": 3.5,
+        "n_elements": 11298,
+        "n_dofs": 59091,
+        "load_area_mm2": 318.443360148271,
+        "reaction_z_N": -24.000000000016065,
+        "F_N": 24.0,
+        "rel_residual": 2.0984798744847467e-10,
+        "solve_time_s": 31.2,
+        "tilt_deg": 0.8076138716138923,
+        "tilt_mag_deg": 0.8076330514196258,
+        "delta_motor_mm": 0.582122161831593,
+        "sigma_xx_mid_bottom_MPa": 1.552069561621583,
+        "sigma_xx_mid_top_MPa": -2.3736456648991195,
+        "vm_max_MPa": 10.597971583122144,
+        "vm_max_beam_x_gt_5mm_MPa": 9.534113623529825,
+        "x_of_vm_max_mm": 0.5001186525472825,
+        "extra_uz": [
+          0.00151970848320225,
+          0.016998124840698237,
+          0.0347851050708919,
+          0.05468168108853405,
+          0.07670868399850575,
+          0.10096167466917473,
+          0.12738019889752933,
+          0.15578016700023645,
+          0.18592394435598786,
+          0.2176846365940237,
+          0.25124628689190687,
+          0.2876540998403993,
+          0.3293936976893354,
+          0.38102013422190895
+        ]
+      },
+      {
+        "h_mm": 2.5,
+        "n_elements": 23201,
+        "n_dofs": 116028,
+        "load_area_mm2": 319.2937035835493,
+        "reaction_z_N": -23.999999999930687,
+        "F_N": 24.0,
+        "rel_residual": 3.357158650364439e-10,
+        "solve_time_s": 77.4,
+        "tilt_deg": 0.8128769708722181,
+        "tilt_mag_deg": 0.8128936589805208,
+        "delta_motor_mm": 0.5865292066537742,
+        "sigma_xx_mid_bottom_MPa": 1.5562603511451234,
+        "sigma_xx_mid_top_MPa": -2.3742411951482474,
+        "vm_max_MPa": 12.24767822409668,
+        "vm_max_beam_x_gt_5mm_MPa": 10.423688874542695,
+        "x_of_vm_max_mm": 0.855557991308256,
+        "extra_uz": [
+          0.0005519262050903504,
+          0.01755031694519408,
+          0.03553044561844056,
+          0.05562886063273661,
+          0.07785970534821533,
+          0.10232813451477127,
+          0.12896848081668455,
+          0.15758754457564528,
+          0.18795290772833895,
+          0.21992688532832935,
+          0.2537174886314666,
+          0.2903161324918656,
+          0.3322378027121003,
+          0.38413804171649807
+        ]
+      },
+      {
+        "h_mm": 2.0,
+        "n_elements": 31765,
+        "n_dofs": 155904,
+        "load_area_mm2": 319.5264646285818,
+        "reaction_z_N": -23.999999999882014,
+        "F_N": 24.0,
+        "rel_residual": 3.6377624088762297e-10,
+        "solve_time_s": 112.3,
+        "tilt_deg": 0.8159116275608679,
+        "tilt_mag_deg": 0.8159125128432125,
+        "delta_motor_mm": 0.5898330742635465,
+        "sigma_xx_mid_bottom_MPa": 1.5625719564596305,
+        "sigma_xx_mid_top_MPa": -2.3756028335411488,
+        "vm_max_MPa": 13.77133212147596,
+        "vm_max_beam_x_gt_5mm_MPa": 11.551579752986129,
+        "x_of_vm_max_mm": 0.7062392485389253,
+        "extra_uz": [
+          0.00105487566312933,
+          0.018100230301808875,
+          0.03619277226575127,
+          0.05644717253826948,
+          0.07884265504156637,
+          0.10347852998808159,
+          0.13028949443725213,
+          0.15908095284702564,
+          0.18961720709692348,
+          0.22176245647204318,
+          0.25571899816626936,
+          0.2924684666708726,
+          0.3345497387707381,
+          0.3866462451108779
+        ]
+      }
+    ],
+    "analytic_ideal": {
+      "tilt_deg": 0.42079361999615744,
+      "delta_motor_mm": 0.3262375245161519,
+      "sigma_xx_mid_bottom_MPa": 1.5884034619049812,
+      "sigma_xx_mid_top_MPa": -2.3904975177509997
+    },
+    "mid_bottom_err_pct": -1.6262559270911359,
+    "mid_top_err_pct": -0.6230788402518006,
+    "tilt_ratio_fem_over_ideal": 1.9389849894840687,
+    "line_x_mm": [
+      0.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0
+    ],
+    "line_fem_uz_mm": [
+      0.00105487566312933,
+      0.018100230301808875,
+      0.03619277226575127,
+      0.05644717253826948,
+      0.07884265504156637,
+      0.10347852998808159,
+      0.13028949443725213,
+      0.15908095284702564,
+      0.18961720709692348,
+      0.22176245647204318,
+      0.25571899816626936,
+      0.2924684666708726,
+      0.3345497387707381,
+      0.3866462451108779
+    ],
+    "line_analytic_uz_mm": [
+      0.0,
+      0.0016470154997637494,
+      0.006447880610218957,
+      0.014192339094048184,
+      0.024670140863563006,
+      0.03767102438466156,
+      0.052984731199145534,
+      0.07040100814453325,
+      0.08970959795748008,
+      0.11070024098382363,
+      0.13316558408154688,
+      0.15720724233143338,
+      0.18387215838671556,
+      0.21607433341827198
+    ],
+    "tilt_change_last_two_pct": 0.37137131398929935,
+    "vm_change_last_two_pct": 12.440348852254868
+  },
+  "frequency_sweep": [
+    {
+      "f1_min": 100.0,
+      "T": 21.484286247498165,
+      "rect": 27.243584224625696
+    },
+    {
+      "f1_min": 125.0,
+      "T": 21.484286247079826,
+      "rect": 29.250673003102232
+    },
+    {
+      "f1_min": 150.0,
+      "T": 24.792682656469633,
+      "rect": 33.509103913538084
+    },
+    {
+      "f1_min": 175.0,
+      "T": null,
+      "rect": 37.63457233869518
+    },
+    {
+      "f1_min": 200.0,
+      "T": null,
+      "rect": 41.655822390085454
+    },
+    {
+      "f1_min": 225.0,
+      "T": null,
+      "rect": 45.65352455598547
+    },
+    {
+      "f1_min": 250.0,
+      "T": null,
+      "rect": 50.231889644687655
+    }
+  ],
+  "figures": {
+    "mass_comparison": "outputs/figures/01_kutle_karsilastirma.png",
+    "mass_breakdown": "outputs/figures/02_kutle_dagilimi.png",
+    "freq_sweep": "outputs/figures/03_frekans_kutle.png",
+    "convergence": "outputs/figures/04_ag_yakinsama.png",
+    "deflection": "outputs/figures/05_cokme_egrisi.png",
+    "fem": "outputs/figures/06_fem_von_mises_petg.png",
+    "calib": "outputs/figures/07_kalibrasyon_dongusu.png",
+    "render_al6061": "outputs/figures/10_cad_al6061_T.png",
+    "render_petg": "outputs/figures/10_cad_petg_T.png",
+    "render_pacf": "outputs/figures/10_cad_pacf_T.png",
+    "render_rect": "outputs/figures/11_cad_petg_referans.png"
+  },
+  "runtime_s": 23.9
+}

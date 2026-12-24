@@ -1,0 +1,159 @@
+{
+  "generated": "2026-12-24 12:50",
+  "params": {
+    "motor": {
+      "J": 0.01,
+      "b": 0.1,
+      "K": 0.01,
+      "R": 1.0,
+      "L": 0.5,
+      "V_max": 12.0
+    },
+    "spec": {
+      "overshoot_pct": 5.0,
+      "settling_s": 2.0,
+      "ss_error_pct": 1.0
+    },
+    "noise_std": 0.005,
+    "pm_min": 60.0,
+    "Tf": 0.01,
+    "dt": 0.001
+  },
+  "zn": {
+    "reaction_curve": {
+      "K_proc": 0.09989449892396746,
+      "L_dead": 0.05349449251967528,
+      "T": 0.7469822585616194
+    },
+    "gains": [
+      167.74164142122615,
+      1567.8402908442467,
+      4.486626991122917
+    ],
+    "eval": {
+      "overshoot_pct": 0.5301241721523908,
+      "settling_s": 0.964,
+      "ss_error_pct": 2.3751445255015824e-09,
+      "ITAE": 0.12157957563393348,
+      "IAE": 0.42058183224266144,
+      "u_max": 12.0,
+      "sat_time_s": 0.853,
+      "gain_margin": Infinity,
+      "phase_margin_deg": 32.307601171002574,
+      "w_crossover": 17.740511966182765,
+      "u_noise_rms": 2.1265935734080474,
+      "meets_spec": true
+    },
+    "no_antiwindup": {
+      "overshoot_pct": 19.73668730475977,
+      "settling_s": 4.19,
+      "ss_error_pct": 0.030629484206801116,
+      "ITAE": 1.2213921080661632,
+      "IAE": 0.8509801080058977,
+      "u_max": 12.0,
+      "sat_time_s": 3.822
+    }
+  },
+  "opt": {
+    "gains": [
+      45.19715064065077,
+      158.60962142443424,
+      1.9605416235484034
+    ],
+    "eval": {
+      "overshoot_pct": 0.2375666247492525,
+      "settling_s": 1.031,
+      "ss_error_pct": 1.8351098418634137e-09,
+      "ITAE": 0.12522567951937566,
+      "IAE": 0.42420389182994944,
+      "u_max": 12.0,
+      "sat_time_s": 0.607,
+      "gain_margin": Infinity,
+      "phase_margin_deg": 60.00000007338025,
+      "w_crossover": 7.298478555333834,
+      "u_noise_rms": 1.0626144623178992,
+      "meets_spec": true
+    },
+    "de_cost": 0.12522567951937566,
+    "de_nfev": 12432
+  },
+  "disturbance": {
+    "TL": 0.01,
+    "zn": {
+      "max_drop_pct": 5.26691022612752,
+      "recovery_s": 0.35199999999999987
+    },
+    "opt": {
+      "max_drop_pct": 5.371594271169522,
+      "recovery_s": 0.3690000000000002
+    }
+  },
+  "monte_carlo": {
+    "zn": {
+      "n": 400,
+      "success_pct": 85.25,
+      "os_p95": 1.4905546661032174,
+      "ts_p95": 5.0,
+      "not_settled": 51,
+      "unreachable": 59,
+      "success_reachable_pct": 99.41348973607037,
+      "os_max_reachable": 2.390966842016895,
+      "ts_max_reachable": 2.1430000000000002
+    },
+    "opt": {
+      "n": 400,
+      "success_pct": 85.25,
+      "os_p95": 1.0027073795076427,
+      "ts_p95": 5.0,
+      "not_settled": 51,
+      "unreachable": 59,
+      "success_reachable_pct": 99.41348973607037,
+      "os_max_reachable": 1.8073452148108515,
+      "ts_max_reachable": 2.144
+    }
+  },
+  "noise_reduction_pct": 50.032085321551634,
+  "pdm": {
+    "n_units": 60,
+    "n_train": 40,
+    "n_test": 20,
+    "rows": 12968,
+    "b_fail": 0.1199,
+    "life_days": {
+      "min": 113,
+      "mean": 215.13333333333333,
+      "max": 386
+    },
+    "rmse_last60_model": 28.67463859400577,
+    "rmse_last60_baseline": 47.2477397434063,
+    "mae_last60_model": 15.754489924309233,
+    "rmse_all_model": 44.05676756628683,
+    "rmse_all_baseline": 42.96768801457922,
+    "feature_importance": {
+      "current_rel": 0.12758227551260903,
+      "vib_rel": 0.43730586507062624,
+      "temp_resid": 0.1356422086952939,
+      "current_A_slope": 0.04387655108936147,
+      "vib_rms_slope": 0.03746920001893902,
+      "temp_C_slope": 0.07955321588591557,
+      "day": 0.13857068372725467
+    },
+    "rmse_improvement_pct": 39.31003102003946,
+    "alarm": {
+      "detected_pct": 100.0,
+      "false_alarm_units": 0,
+      "lead_min": 13.0,
+      "lead_median": 42.0,
+      "lead_max": 104.0
+    }
+  },
+  "figures": {
+    "step": "outputs/figures/01_basamak_cevabi.png",
+    "dist": "outputs/figures/02_bozucu_cevabi.png",
+    "mc": "outputs/figures/03_monte_carlo.png",
+    "unit": "outputs/figures/04_sensor_izleri.png",
+    "rul": "outputs/figures/05_rul_tahmini.png",
+    "lead": "outputs/figures/06_alarm_ozellik.png"
+  },
+  "runtime_s": 57.9
+}

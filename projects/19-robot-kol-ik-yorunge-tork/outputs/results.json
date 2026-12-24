@@ -1,0 +1,319 @@
+{
+  "generated": "2026-12-24 14:08",
+  "arm": {
+    "L1": 0.3,
+    "L2": 0.25,
+    "m1": 1.2,
+    "m2": 0.8,
+    "m_motor2": 0.4,
+    "m_load": 0.5
+  },
+  "dyn_coeffs": [
+    0.23691666666666666,
+    0.0675,
+    0.04791666666666666,
+    6.7688999999999995,
+    2.20725
+  ],
+  "PA": [
+    0.42,
+    -0.12
+  ],
+  "PB": [
+    -0.12,
+    0.38
+  ],
+  "qa_deg": [
+    17.6527448849279,
+    -75.20666239188752
+  ],
+  "qb_deg": [
+    146.34024653982323,
+    -87.59286920997052
+  ],
+  "T_move": 0.8,
+  "dwell": 0.3,
+  "tau_lim": [
+    25.0,
+    10.0
+  ],
+  "eff": 0.85,
+  "stats": {
+    "kubik": {
+      "tau_peak": [
+        13.216763467723313,
+        2.45895244172467
+      ],
+      "tau_rms": [
+        7.903551951638313,
+        1.3070272664539984
+      ],
+      "qd_peak": [
+        4.211288643831703,
+        0.40533767026597267
+      ],
+      "jerk_peak": [
+        52.64110804790107,
+        5.066720878324986
+      ],
+      "path_m": 0.9016917149882571,
+      "power_peak_W": 31.358693560592428
+    },
+    "quintic": {
+      "tau_peak": [
+        12.799237753734364,
+        2.3166351232307045
+      ],
+      "tau_rms": [
+        8.603910008430145,
+        1.2661894271296144
+      ],
+      "qd_peak": [
+        5.264110804789628,
+        0.5066720878324658
+      ],
+      "jerk_peak": [
+        259.26814986096895,
+        24.954629503428073
+      ],
+      "path_m": 0.901691521151406,
+      "power_peak_W": 44.32020433427493
+    },
+    "trapez": {
+      "tau_peak": [
+        11.821164514423238,
+        2.14026488681659
+      ],
+      "tau_rms": [
+        8.078720977454267,
+        1.2959081137011719
+      ],
+      "qd_peak": [
+        4.211288643831702,
+        0.40533767026597256
+      ],
+      "jerk_peak": [
+        7896.166207184433,
+        760.0081317486978
+      ],
+      "path_m": 0.9016916752172028,
+      "power_peak_W": 43.46332972704586
+    },
+    "kartezyen": {
+      "tau_peak": [
+        10.642847507989268,
+        2.0758254197578303
+      ],
+      "tau_rms": [
+        7.966981383227639,
+        0.9346815744929035
+      ],
+      "qd_peak": [
+        8.76915759509427,
+        4.63882171332898
+      ],
+      "jerk_peak": [
+        1542.9868212495403,
+        608.7180265126335
+      ],
+      "path_m": 0.7359347797189641,
+      "power_peak_W": 65.14443842678496
+    }
+  },
+  "t_min": {
+    "kubik": 0.45357918289416244,
+    "quintic": 0.439368970518364,
+    "trapez": 0.39281410723379195,
+    "kartezyen": 0.4618276268788514
+  },
+  "names": {
+    "kubik": "Kübik (eklem)",
+    "quintic": "5. derece (eklem)",
+    "trapez": "Trapez hız (eklem)",
+    "kartezyen": "5. derece (Kartezyen doğru)"
+  },
+  "gearbox": {
+    "1": {
+      "J_load_max": 0.27138666666666666,
+      "gravity_rms_share": 0.6959434828312036,
+      "tau_cycle_rms": 8.033813264047751,
+      "tau_cycle_peak": 12.799237753734364,
+      "motors": {
+        "Servo 400 W": {
+          "feasible": [
+            8.0,
+            47.0
+          ],
+          "best_ratio": 47.0,
+          "best_rms_margin": 5.912946020676962,
+          "rec_ratio": 12.0,
+          "rec_margin": 1.6053843393285812,
+          "rec_rpm": 603.2226640073218,
+          "rec_peak_ratio": 0.33019892544419155,
+          "n_inertia_match": 100.25646126156339
+        },
+        "Servo 200 W": {
+          "feasible": [
+            15.0,
+            47.0
+          ],
+          "best_ratio": 47.0,
+          "best_rms_margin": 3.044874378635592,
+          "rec_ratio": 23.0,
+          "rec_margin": 1.540826571880694,
+          "rec_rpm": 1156.1767726807,
+          "rec_peak_ratio": 0.3471412364769388,
+          "n_inertia_match": 122.78858675396927
+        },
+        "Servo 100 W": {
+          "feasible": [
+            30.0,
+            47.0
+          ],
+          "best_ratio": 47.0,
+          "best_rms_margin": 1.5716392890497248,
+          "rec_ratio": 45.0,
+          "rec_margin": 1.5063122016774262,
+          "rec_rpm": 2262.0849900274566,
+          "rec_peak_ratio": 0.3570075446269859,
+          "n_inertia_match": 232.97496288943438
+        },
+        "Servo 50 W": {
+          "feasible": null,
+          "best_ratio": null,
+          "best_rms_margin": null,
+          "rec_ratio": null,
+          "rec_margin": null,
+          "rec_rpm": null,
+          "rec_peak_ratio": null,
+          "n_inertia_match": 329.47635221160664
+        }
+      }
+    },
+    "2": {
+      "J_load_max": 0.04791666666666666,
+      "gravity_rms_share": 1.2362282152293993,
+      "tau_cycle_rms": 1.2393952766623186,
+      "tau_cycle_peak": 2.3166351232307054,
+      "motors": {
+        "Servo 400 W": {
+          "feasible": [
+            5.0,
+            300.0
+          ],
+          "best_ratio": 213.0,
+          "best_rms_margin": 194.65862827754412,
+          "rec_ratio": 5.0,
+          "rec_margin": 4.356259864382282,
+          "rec_rpm": 24.191810191568365,
+          "rec_peak_ratio": 0.14262654682704237,
+          "n_inertia_match": 42.12708580028639
+        },
+        "Servo 200 W": {
+          "feasible": [
+            5.0,
+            300.0
+          ],
+          "best_ratio": 261.0,
+          "best_rms_margin": 120.14192428678044,
+          "rec_ratio": 5.0,
+          "rec_margin": 2.19505993514806,
+          "rec_rpm": 24.191810191568365,
+          "rec_peak_ratio": 0.28529798167353543,
+          "n_inertia_match": 51.59493228057419
+        },
+        "Servo 100 W": {
+          "feasible": [
+            5.0,
+            300.0
+          ],
+          "best_ratio": 300.0,
+          "best_rms_margin": 76.88958984513133,
+          "rec_ratio": 7.0,
+          "rec_margin": 1.5364012392245103,
+          "rec_rpm": 33.86853426819571,
+          "rec_peak_ratio": 0.40977237603414457,
+          "n_inertia_match": 97.89450103725608
+        },
+        "Servo 50 W": {
+          "feasible": [
+            10.0,
+            300.0
+          ],
+          "best_ratio": 300.0,
+          "best_rms_margin": 36.07363632745002,
+          "rec_ratio": 14.0,
+          "rec_margin": 1.536569410736133,
+          "rec_rpm": 67.73706853639142,
+          "rec_peak_ratio": 0.405434451651838,
+          "n_inertia_match": 138.44373104863456
+        }
+      }
+    }
+  },
+  "choice": {
+    "1": {
+      "motor": "Servo 100 W",
+      "ratio": 45.0,
+      "margin": 1.5063122016774262,
+      "rpm": 2262.0849900274566,
+      "peak_use": 0.3570075446269859,
+      "n_match": 232.97496288943438,
+      "feasible": [
+        30.0,
+        47.0
+      ]
+    },
+    "2": {
+      "motor": "Servo 50 W",
+      "ratio": 14.0,
+      "margin": 1.536569410736133,
+      "rpm": 67.73706853639142,
+      "peak_use": 0.405434451651838,
+      "n_match": 138.44373104863456,
+      "feasible": [
+        10.0,
+        300.0
+      ]
+    }
+  },
+  "motors": [
+    {
+      "name": "Servo 400 W",
+      "T_cont": 1.27,
+      "T_peak": 3.82,
+      "n_max": 3000,
+      "J_rotor": 2.7e-05
+    },
+    {
+      "name": "Servo 200 W",
+      "T_cont": 0.64,
+      "T_peak": 1.91,
+      "n_max": 3000,
+      "J_rotor": 1.8e-05
+    },
+    {
+      "name": "Servo 100 W",
+      "T_cont": 0.32,
+      "T_peak": 0.95,
+      "n_max": 3000,
+      "J_rotor": 5e-06
+    },
+    {
+      "name": "Servo 50 W",
+      "T_cont": 0.16,
+      "T_peak": 0.48,
+      "n_max": 3000,
+      "J_rotor": 2.5e-06
+    }
+  ],
+  "speed_margin": 0.8,
+  "margin_req": 1.5,
+  "figures": {
+    "workspace": "outputs/figures/01_calisma_alani.png",
+    "profiles": "outputs/figures/02_profil_tork.png",
+    "gearbox": "outputs/figures/03_reduktor.png",
+    "tmin": "outputs/figures/04_min_sure.png"
+  },
+  "runtime_s": 1.0
+}

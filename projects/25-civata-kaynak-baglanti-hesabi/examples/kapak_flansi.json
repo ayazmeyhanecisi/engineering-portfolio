@@ -1,0 +1,6 @@
+{
+  "name": "kapak_flansi",
+  "title": "Basınçlı Kapak Flanşı – Cıvata Hesap Föyü",
+  "bolt": {"d": 10, "grade": "8.8", "l_K": 40, "D_A": 40, "F_A_max": 12000, "F_A_min": 0, "F_Kerf": 5000,
+           "alpha_A": 1.6, "mu_G": 0.12, "mu_K": 0.12, "n_load": 0.5, "p_G": 700}
+}
