@@ -16,6 +16,24 @@ Teertstra composite Nusselt correlation, corrected-length fin efficiency, Muzych
 Thermal resistance −38.2 %; base temperature −7.0 °C. Same R as baseline at −37 % mass.
 1D fin model verified against a 2D finite-volume cross-section (0.34 % difference). STEP/STL in `outputs/cad/`.
 
+<!-- SOLIDWORKS -->
+## SOLIDWORKS part & drawing / SOLIDWORKS parça ve teknik resim
+
+**EN.** The STEP geometry is opened in SOLIDWORKS 2023 and saved as a native part (`.SLDPRT`, imported solid body)
+with an A3 ISO drawing (`.SLDDRW`): first-angle projection (front, top, left) plus isometric view, title block,
+overall dimensions and hole diameters. Each drawing is also exported as PDF.
+
+**TR.** STEP geometrisi SOLIDWORKS 2023'te açılıp parça (`.SLDPRT`, içe aktarılmış katı gövde) olarak kaydedildi ve
+A3 ISO teknik resmi (`.SLDDRW`) hazırlandı: birinci açı izdüşümü (ön, üst, sol) + izometrik görünüş, antet,
+genel ölçüler ve delik çapları. Her resim PDF olarak da dışa aktarıldı.
+
+![isi_alici teknik resim](outputs/solidworks/isi_alici_teknik_resim.png)
+
+| Parça | Parça dosyası | Teknik resim | PDF | 3B görsel |
+|---|---|---|---|---|
+| `isi_alici` | [SLDPRT](outputs/solidworks/isi_alici.SLDPRT) | [SLDDRW](outputs/solidworks/isi_alici.SLDDRW) | [PDF](outputs/solidworks/isi_alici_teknik_resim.pdf) | [PNG](outputs/solidworks/isi_alici_3B.png) |
+<!-- /SOLIDWORKS -->
+
 ## Türkçe
 Optimum 28 kanat × 0,6 mm; ısıl direnç %38,2 düşük. Optimum kanat sayısı fan eğrisine bağlı.
 

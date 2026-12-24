@@ -17,6 +17,25 @@ stress, Kv, Km, life factors. Constraints S_F ≥ 1.5, S_H ≥ 1.2.
 Contact (pitting) governs. Involute pinion/gear exported as STEP/STL (`outputs/cad/`). Tests check the AGMA contact equation
 against an independent Hertz cylinder solution.
 
+<!-- SOLIDWORKS -->
+## SOLIDWORKS part & drawing / SOLIDWORKS parça ve teknik resim
+
+**EN.** The STEP geometry is opened in SOLIDWORKS 2023 and saved as a native part (`.SLDPRT`, imported solid body)
+with an A3 ISO drawing (`.SLDDRW`): first-angle projection (front, top, left) plus isometric view, title block,
+overall dimensions and hole diameters. Each drawing is also exported as PDF.
+
+**TR.** STEP geometrisi SOLIDWORKS 2023'te açılıp parça (`.SLDPRT`, içe aktarılmış katı gövde) olarak kaydedildi ve
+A3 ISO teknik resmi (`.SLDDRW`) hazırlandı: birinci açı izdüşümü (ön, üst, sol) + izometrik görünüş, antet,
+genel ölçüler ve delik çapları. Her resim PDF olarak da dışa aktarıldı.
+
+![pinyon teknik resim](outputs/solidworks/pinyon_teknik_resim.png)
+
+| Parça | Parça dosyası | Teknik resim | PDF | 3B görsel |
+|---|---|---|---|---|
+| `disli` | [SLDPRT](outputs/solidworks/disli.SLDPRT) | [SLDDRW](outputs/solidworks/disli.SLDDRW) | [PDF](outputs/solidworks/disli_teknik_resim.pdf) | [PNG](outputs/solidworks/disli_3B.png) |
+| `pinyon` | [SLDPRT](outputs/solidworks/pinyon.SLDPRT) | [SLDDRW](outputs/solidworks/pinyon.SLDDRW) | [PDF](outputs/solidworks/pinyon_teknik_resim.pdf) | [PNG](outputs/solidworks/pinyon_3B.png) |
+<!-- /SOLIDWORKS -->
+
 ## Türkçe
 Aynı malzemede yalnızca geometri optimizasyonu kütleyi %36, daha sert çelikle birlikte %73 azaltıyor. Belirleyici şart yüzey basıncı.
 

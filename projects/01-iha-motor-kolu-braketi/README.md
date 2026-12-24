@@ -41,6 +41,29 @@ for Al 6061-T6 (CNC), PETG and PA12-CF (FDM).
 | PA12-CF (FDM) | T-section (optimised) | 14.8×1.6, 2.8×16.0, 5.3 | 14.60 | 0.960 | 150.4 | 23.59 | 1.53 |
 | PA12-CF (FDM) | Solid rectangle | 7.6×14.7, –, 5.8 | 23.73 | 0.550 | 150.0 | 20.35 | 1.77 |
 
+<!-- SOLIDWORKS -->
+## SOLIDWORKS part & drawing / SOLIDWORKS parça ve teknik resim
+
+**EN.** The STEP geometry is opened in SOLIDWORKS 2023 and saved as a native part (`.SLDPRT`, imported solid body)
+with an A3 ISO drawing (`.SLDDRW`): first-angle projection (front, top, left) plus isometric view, title block,
+overall dimensions and hole diameters. Each drawing is also exported as PDF.
+
+**TR.** STEP geometrisi SOLIDWORKS 2023'te açılıp parça (`.SLDPRT`, içe aktarılmış katı gövde) olarak kaydedildi ve
+A3 ISO teknik resmi (`.SLDDRW`) hazırlandı: birinci açı izdüşümü (ön, üst, sol) + izometrik görünüş, antet,
+genel ölçüler ve delik çapları. Her resim PDF olarak da dışa aktarıldı.
+
+![braket_al6061_T teknik resim](outputs/solidworks/braket_al6061_T_teknik_resim.png)
+
+| Parça | Parça dosyası | Teknik resim | PDF | 3B görsel |
+|---|---|---|---|---|
+| `braket_al6061_T` | [SLDPRT](outputs/solidworks/braket_al6061_T.SLDPRT) | [SLDDRW](outputs/solidworks/braket_al6061_T.SLDDRW) | [PDF](outputs/solidworks/braket_al6061_T_teknik_resim.pdf) | [PNG](outputs/solidworks/braket_al6061_T_3B.png) |
+| `braket_al6061_rect` | [SLDPRT](outputs/solidworks/braket_al6061_rect.SLDPRT) | [SLDDRW](outputs/solidworks/braket_al6061_rect.SLDDRW) | [PDF](outputs/solidworks/braket_al6061_rect_teknik_resim.pdf) | [PNG](outputs/solidworks/braket_al6061_rect_3B.png) |
+| `braket_pacf_T` | [SLDPRT](outputs/solidworks/braket_pacf_T.SLDPRT) | [SLDDRW](outputs/solidworks/braket_pacf_T.SLDDRW) | [PDF](outputs/solidworks/braket_pacf_T_teknik_resim.pdf) | [PNG](outputs/solidworks/braket_pacf_T_3B.png) |
+| `braket_pacf_rect` | [SLDPRT](outputs/solidworks/braket_pacf_rect.SLDPRT) | [SLDDRW](outputs/solidworks/braket_pacf_rect.SLDDRW) | [PDF](outputs/solidworks/braket_pacf_rect_teknik_resim.pdf) | [PNG](outputs/solidworks/braket_pacf_rect_3B.png) |
+| `braket_petg_T` | [SLDPRT](outputs/solidworks/braket_petg_T.SLDPRT) | [SLDDRW](outputs/solidworks/braket_petg_T.SLDDRW) | [PDF](outputs/solidworks/braket_petg_T_teknik_resim.pdf) | [PNG](outputs/solidworks/braket_petg_T_3B.png) |
+| `braket_petg_rect` | [SLDPRT](outputs/solidworks/braket_petg_rect.SLDPRT) | [SLDDRW](outputs/solidworks/braket_petg_rect.SLDDRW) | [PDF](outputs/solidworks/braket_petg_rect_teknik_resim.pdf) | [PNG](outputs/solidworks/braket_petg_rect_3B.png) |
+<!-- /SOLIDWORKS -->
+
 ## Türkçe
 
 **Problem.** Çok rotorlu İHA'da motor kolu konsol bir kiriştir: fazla esnekse itki vektörü sapar ve doğal frekans titreşim bandına

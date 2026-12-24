@@ -6,6 +6,8 @@ Python ile yapılmış 26 mühendislik projesi. Raporlardaki her sayı bu depoda
 
 Each project folder contains / Her proje klasöründe: `src/` (code), `tests/`, `outputs/` (figures, `results.json`, CAD where relevant), `report/` (PDF technical report), `README.md` (EN/TR).
 
+**SOLIDWORKS:** projects 01, 07, 08 and 11 also include SOLIDWORKS 2023 parts (`.SLDPRT`) and A3 ISO drawings (`.SLDDRW` + PDF) in `outputs/solidworks/`. / 01, 07, 08 ve 11 numaralı projelerde `outputs/solidworks/` altında SOLIDWORKS parça dosyaları ve A3 ISO teknik resimleri (`.SLDDRW` + PDF) de var.
+
 | # | Project · Proje | Tests | Report |
 |---|---|---|---|
 | 01 | [Parametrik İHA Motor Kolu Braketi – FEM Doğrulamalı Kütle Optimizasyonu](projects/01-iha-motor-kolu-braketi/) | 8 passed | [PDF](projects/01-iha-motor-kolu-braketi/report/Teknik_Rapor_IHA_Motor_Kolu_Braketi.pdf) |
