@@ -8,7 +8,7 @@
 
 ## English
 Multi-scale anomaly maps (DoG blob & patch scales, Sato ridge filter) → robust z-score thresholds tuned on a separate validation
-set (≤ 5 % false boxes on good parts) → bounding boxes; 30 hand-crafted features (orientation histogram, component shape, LBP)
+set (≤ 5 % false boxes on good parts) → bounding boxes; 32 hand-crafted features (orientation histogram, component shape, LBP)
 → random forest.
 
 | Test set (n = 1000) | Value |

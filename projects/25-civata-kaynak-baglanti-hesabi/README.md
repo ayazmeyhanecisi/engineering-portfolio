@@ -8,7 +8,7 @@ Axially loaded bolted joint per the VDI 2230 Part 1 calculation chain (stiffness
 surface pressure, residual clamp load, tightening torque) and a fillet-weld group (unit-line method, EN 1993-1-8 static, FAT S–N fatigue). JSON in → one-page PDF calc sheet out.
 - Smallest bolt for 0…12 kN: M10 8.8 with a torque wrench, M8 with yield-controlled tightening
 - Grade 12.9 fails at every size: higher preload exceeds the 700 MPa surface pressure limit
-- Weld: fatigue needs 3.4× the static throat; result very sensitive to FAT class
+- Weld: fatigue needs 5.6× the static throat; result very sensitive to FAT class
 
 ```powershell
 pip install numpy matplotlib reportlab pytest

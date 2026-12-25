@@ -89,6 +89,16 @@ def main():
     _, rs = run_reps(sts_p, B_bn)
     frac = np.mean([np.array(r["state_frac"]) for r in rs], axis=0)
     print("decomp", decomp, "B_need", B_need, round(time.time() - t0, 1))
+    # adil karşılaştırma: modelde arıza istasyon başına sayılıyor. SALBP-1'de iki test görevi ayrı istasyonlarda
+    # (2 arızalı istasyon), SALBP-2'de aynı istasyonda (1). SALBP-2'de de 2 istasyon arızalı olsaydı kazanç ne olurdu?
+    sts_f = list(stations_from(bal["plan"]))
+    s6 = sts_f[5]; sts_f[5] = ln.Station(s6.mean, s6.cv, MTBF, MTTR)
+    th_f, _ = run_reps(sts_f, 2)
+    e2m = des["exact"]["rows"][BUFS.index(2)]["mean"]
+    fair = {"plan_2fail_B2_mean": float(th_f.mean()), "plan_2fail_B2_p_meet": float(np.mean(th_f >= DEMAND)),
+            "exact_B2_mean": e2m, "gain_same_failures": float(th_f.mean() / e2m - 1),
+            "gain_same_buffer_B1": des["plan"]["rows"][BUFS.index(1)]["mean"] / des["exact"]["rows"][BUFS.index(1)]["mean"] - 1}
+    print("fair", fair, round(time.time() - t0, 1))
 
     # ---- grafikler
     figs = {}
@@ -137,7 +147,7 @@ def main():
         "generated": time.strftime("%Y-%m-%d %H:%M"), "n_tasks": len(tw), "work_content": total, "shift_s": SHIFT_S, "demand": DEMAND, "takt": TAKT,
         "cv_task": CV_TASK, "cv_auto": CV_AUTO, "mtbf": MTBF, "mttr": MTTR, "reps": REPS, "bufs": BUFS,
         "takts": takts, "compare": cmp, "balances": {k: v for k, v in bal.items()}, "metrics": M, "des": des, "decomp": decomp,
-        "plan_cycle": PLAN, "m_takt": m1, "state_frac": frac.tolist(), "B_bottleneck": B_bn, "B_need_90": B_need,
+        "plan_cycle": PLAN, "m_takt": m1, "state_frac": frac.tolist(), "B_bottleneck": B_bn, "B_need_90": B_need, "fair": fair,
         "figures": {k: str(Path(v).relative_to(ROOT)).replace("\\", "/") for k, v in figs.items()},
         "runtime_s": round(time.time() - t0, 1)})
     print(f"bitti {time.time()-t0:.0f}s")

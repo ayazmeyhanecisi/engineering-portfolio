@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24 14:49",
+  "generated": "2026-12-25 08:20",
   "n_tasks": 20,
   "work_content": 347,
   "shift_s": 27000.0,
@@ -515,11 +515,18 @@
     "exact": null,
     "plan": 1
   },
+  "fair": {
+    "plan_2fail_B2_mean": 405.92,
+    "plan_2fail_B2_p_meet": 0.92,
+    "exact_B2_mean": 363.16,
+    "gain_same_failures": 0.11774424496089875,
+    "gain_same_buffer_B1": 0.16906154274575314
+  },
   "figures": {
     "compare": "outputs/figures/01_dengeleme_karsilastirma.png",
     "loads": "outputs/figures/02_istasyon_yukleri.png",
     "buffer": "outputs/figures/03_ara_stok.png",
     "bottleneck": "outputs/figures/04_darbogaz.png"
   },
-  "runtime_s": 17.7
+  "runtime_s": 12.1
 }
