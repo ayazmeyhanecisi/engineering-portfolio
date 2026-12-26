@@ -37,6 +37,12 @@ Each project folder contains / Her proje klasöründe: `src/` (code), `tests/`, 
 | 25 | [Cıvatalı ve Kaynaklı Bağlantı Hesap Aracı (VDI 2230 yaklaşımı + FAT yorulma) – Otomatik PDF Hesap Föyü](projects/25-civata-kaynak-baglanti-hesabi/) | 6 passed | [PDF](projects/25-civata-kaynak-baglanti-hesabi/report/Teknik_Rapor_Civata_Kaynak.pdf) |
 | 26 | [Montaj Hattı Dengeleme (RPW · MILP) ve Kesikli Olay Benzetimi ile Darboğaz Analizi](projects/26-hat-dengeleme-des/) | 6 passed | [PDF](projects/26-hat-dengeleme-des/report/Teknik_Rapor_Hat_Dengeleme_DES.pdf) |
 
+## CAD projects · CAD projeleri
+
+| Project · Proje | Drawings · Teknik resim | Report · Rapor |
+|---|---|---|
+| [Motor Tutucu – T200 İtici Bağlantısı (SOLIDWORKS + FEA)](cad-projects/motor-tutucu/) | [PDF](cad-projects/motor-tutucu/teknik-resim/Motor_Tutucu_Teknik_Resim.pdf) | [PDF](cad-projects/motor-tutucu/rapor/Motor_Tutucu_Montaj_von_Mises_Raporu.pdf) |
+
 ## Run · Çalıştırma
 
 ```powershell
