@@ -1,4 +1,4 @@
-"""results -> Arcapture düzeninde HTML + PDF rapor, xlsx alışveriş listesi, bağlantı şeması"""
+"""results -> HTML + PDF rapor, xlsx alışveriş listesi, bağlantı şeması"""
 import json, subprocess, tempfile, base64, io, re
 from pathlib import Path
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt, numpy as np
