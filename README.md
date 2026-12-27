@@ -39,9 +39,10 @@ Each project folder contains / Her proje klasöründe: `src/` (code), `tests/`, 
 
 ## CAD projects · CAD projeleri
 
-| Project · Proje | Drawings · Teknik resim | Report · Rapor |
+| Project · Proje | Drawings / CAD · Çizim | Report · Rapor |
 |---|---|---|
 | [Motor Tutucu – T200 İtici Bağlantısı (SOLIDWORKS + FEA)](cad-projects/motor-tutucu/) | [PDF](cad-projects/motor-tutucu/teknik-resim/Motor_Tutucu_Teknik_Resim.pdf) | [PDF](cad-projects/motor-tutucu/rapor/Motor_Tutucu_Montaj_von_Mises_Raporu.pdf) |
+| [Lumistep – Bastığın Basamağı Aydınlatan Merdiven (ESP32 + CAD + Simülasyon)](cad-projects/lumistep/) | [STEP](cad-projects/lumistep/03-Montaj-STEP/Alloydrive-Lumistep-Tam-Montaj.step) | [PDF](cad-projects/lumistep/Alloydrive-Lumistep-Proje-Raporu.pdf) |
 
 ## Run · Çalıştırma
 

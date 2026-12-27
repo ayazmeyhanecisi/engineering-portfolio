@@ -1,0 +1,1160 @@
+{
+ "parca": 181,
+ "gecersiz": [],
+ "aday_cift": 310,
+ "temas": [
+  [
+   "BrainBox",
+   "Screw_plate_1",
+   19.6
+  ],
+  [
+   "BrainBox",
+   "Screw_plate_2",
+   19.6
+  ],
+  [
+   "BrainBox",
+   "Screw_plate_3",
+   19.6
+  ],
+  [
+   "BrainBox",
+   "Screw_plate_4",
+   19.6
+  ]
+ ],
+ "stl": [
+  {
+   "dosya": "001-Sensor-kutusu-(SensorPod)-10adet.stl",
+   "adet": 10,
+   "renk": "Turuncu",
+   "olcu": [
+    62.0,
+    48.0,
+    24.9
+   ],
+   "gram": 23.0,
+   "nt": "Ön yüz (pencere) tablada; arka açık taraf yukarı",
+   "solid": 1,
+   "valid": true
+  },
+  {
+   "dosya": "002-Sensor-kutusu-kapagi-(SensorPodLid)-10adet.stl",
+   "adet": 10,
+   "renk": "Antrasit",
+   "olcu": [
+    37.2,
+    43.5,
+    16.4
+   ],
+   "gram": 3.8,
+   "nt": "Düz duvar yüzü tablada; takoz yukarı",
+   "solid": 1,
+   "valid": true
+  },
+  {
+   "dosya": "003-Elektronik-plakasi-(BrainPlate)-1adet.stl",
+   "adet": 1,
+   "renk": "Turuncu",
+   "olcu": [
+    200.4,
+    205.0,
+    13.5
+   ],
+   "gram": 125.6,
+   "nt": "Ayaklar tablada; ayakların arası köprü olur, 'yalnız tabladan' destek açın",
+   "solid": 1,
+   "valid": true
+  }
+ ],
+ "montaj_MB": 11.1,
+ "liste": [
+  {
+   "no": 1,
+   "tr": "Basamak",
+   "kod": "Tread_01",
+   "dosya": "001-Basamak-(Tread_01)-K01-1adet.step"
+  },
+  {
+   "no": 2,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_01",
+   "dosya": "002-LED-profili-17x8-(LedProfile_01)-K01-1adet.step"
+  },
+  {
+   "no": 3,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_01",
+   "dosya": "003-COB-LED-serit-24V-(LedStrip_01)-K01-1adet.step"
+  },
+  {
+   "no": 4,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_01",
+   "dosya": "004-Opal-difuzor-(Diffuser_01)-K01-1adet.step"
+  },
+  {
+   "no": 5,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_01_1",
+   "dosya": "005-Profil-klipsi-(Clip_01_1)-K01-1adet.step"
+  },
+  {
+   "no": 6,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_01_1",
+   "dosya": "006-Sunta-vidasi-3.5x16-(Screw_clip_01_1)-K01-1adet.step"
+  },
+  {
+   "no": 7,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_01_2",
+   "dosya": "007-Profil-klipsi-(Clip_01_2)-K01-1adet.step"
+  },
+  {
+   "no": 8,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_01_2",
+   "dosya": "008-Sunta-vidasi-3.5x16-(Screw_clip_01_2)-K01-1adet.step"
+  },
+  {
+   "no": 9,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_01",
+   "dosya": "009-Sensor-kutusu-(SensorPod_01)-K01-1adet.step"
+  },
+  {
+   "no": 10,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_01",
+   "dosya": "010-Sensor-kutusu-kapagi-(SensorPodLid_01)-K01-1adet.step"
+  },
+  {
+   "no": 11,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_01",
+   "dosya": "011-VL53L1X-sensor-karti-(VL53L1X_01)-K01-1adet.step"
+  },
+  {
+   "no": 12,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_01_1",
+   "dosya": "012-Sunta-vidasi-3.5x16-(Screw_pod_01_1)-K01-1adet.step"
+  },
+  {
+   "no": 13,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_01_2",
+   "dosya": "013-Sunta-vidasi-3.5x16-(Screw_pod_01_2)-K01-1adet.step"
+  },
+  {
+   "no": 14,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_01",
+   "dosya": "014-Kablo-kanali-25x16-yatay-(Duct_01)-K01-1adet.step"
+  },
+  {
+   "no": 15,
+   "tr": "Basamak",
+   "kod": "Tread_02",
+   "dosya": "015-Basamak-(Tread_02)-K01-1adet.step"
+  },
+  {
+   "no": 16,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_02",
+   "dosya": "016-LED-profili-17x8-(LedProfile_02)-K01-1adet.step"
+  },
+  {
+   "no": 17,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_02",
+   "dosya": "017-COB-LED-serit-24V-(LedStrip_02)-K01-1adet.step"
+  },
+  {
+   "no": 18,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_02",
+   "dosya": "018-Opal-difuzor-(Diffuser_02)-K01-1adet.step"
+  },
+  {
+   "no": 19,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_02_1",
+   "dosya": "019-Profil-klipsi-(Clip_02_1)-K01-1adet.step"
+  },
+  {
+   "no": 20,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_02_1",
+   "dosya": "020-Sunta-vidasi-3.5x16-(Screw_clip_02_1)-K01-1adet.step"
+  },
+  {
+   "no": 21,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_02_2",
+   "dosya": "021-Profil-klipsi-(Clip_02_2)-K01-1adet.step"
+  },
+  {
+   "no": 22,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_02_2",
+   "dosya": "022-Sunta-vidasi-3.5x16-(Screw_clip_02_2)-K01-1adet.step"
+  },
+  {
+   "no": 23,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_02",
+   "dosya": "023-Sensor-kutusu-(SensorPod_02)-K01-1adet.step"
+  },
+  {
+   "no": 24,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_02",
+   "dosya": "024-Sensor-kutusu-kapagi-(SensorPodLid_02)-K01-1adet.step"
+  },
+  {
+   "no": 25,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_02",
+   "dosya": "025-VL53L1X-sensor-karti-(VL53L1X_02)-K01-1adet.step"
+  },
+  {
+   "no": 26,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_02_1",
+   "dosya": "026-Sunta-vidasi-3.5x16-(Screw_pod_02_1)-K01-1adet.step"
+  },
+  {
+   "no": 27,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_02_2",
+   "dosya": "027-Sunta-vidasi-3.5x16-(Screw_pod_02_2)-K01-1adet.step"
+  },
+  {
+   "no": 28,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_02",
+   "dosya": "028-Kablo-kanali-25x16-yatay-(Duct_02)-K01-1adet.step"
+  },
+  {
+   "no": 29,
+   "tr": "Basamak",
+   "kod": "Tread_03",
+   "dosya": "029-Basamak-(Tread_03)-K01-1adet.step"
+  },
+  {
+   "no": 30,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_03",
+   "dosya": "030-LED-profili-17x8-(LedProfile_03)-K01-1adet.step"
+  },
+  {
+   "no": 31,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_03",
+   "dosya": "031-COB-LED-serit-24V-(LedStrip_03)-K01-1adet.step"
+  },
+  {
+   "no": 32,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_03",
+   "dosya": "032-Opal-difuzor-(Diffuser_03)-K01-1adet.step"
+  },
+  {
+   "no": 33,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_03_1",
+   "dosya": "033-Profil-klipsi-(Clip_03_1)-K01-1adet.step"
+  },
+  {
+   "no": 34,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_03_1",
+   "dosya": "034-Sunta-vidasi-3.5x16-(Screw_clip_03_1)-K01-1adet.step"
+  },
+  {
+   "no": 35,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_03_2",
+   "dosya": "035-Profil-klipsi-(Clip_03_2)-K01-1adet.step"
+  },
+  {
+   "no": 36,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_03_2",
+   "dosya": "036-Sunta-vidasi-3.5x16-(Screw_clip_03_2)-K01-1adet.step"
+  },
+  {
+   "no": 37,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_03",
+   "dosya": "037-Sensor-kutusu-(SensorPod_03)-K01-1adet.step"
+  },
+  {
+   "no": 38,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_03",
+   "dosya": "038-Sensor-kutusu-kapagi-(SensorPodLid_03)-K01-1adet.step"
+  },
+  {
+   "no": 39,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_03",
+   "dosya": "039-VL53L1X-sensor-karti-(VL53L1X_03)-K01-1adet.step"
+  },
+  {
+   "no": 40,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_03_1",
+   "dosya": "040-Sunta-vidasi-3.5x16-(Screw_pod_03_1)-K01-1adet.step"
+  },
+  {
+   "no": 41,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_03_2",
+   "dosya": "041-Sunta-vidasi-3.5x16-(Screw_pod_03_2)-K01-1adet.step"
+  },
+  {
+   "no": 42,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_03",
+   "dosya": "042-Kablo-kanali-25x16-yatay-(Duct_03)-K01-1adet.step"
+  },
+  {
+   "no": 43,
+   "tr": "Basamak",
+   "kod": "Tread_04",
+   "dosya": "043-Basamak-(Tread_04)-K01-1adet.step"
+  },
+  {
+   "no": 44,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_04",
+   "dosya": "044-LED-profili-17x8-(LedProfile_04)-K01-1adet.step"
+  },
+  {
+   "no": 45,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_04",
+   "dosya": "045-COB-LED-serit-24V-(LedStrip_04)-K01-1adet.step"
+  },
+  {
+   "no": 46,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_04",
+   "dosya": "046-Opal-difuzor-(Diffuser_04)-K01-1adet.step"
+  },
+  {
+   "no": 47,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_04_1",
+   "dosya": "047-Profil-klipsi-(Clip_04_1)-K01-1adet.step"
+  },
+  {
+   "no": 48,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_04_1",
+   "dosya": "048-Sunta-vidasi-3.5x16-(Screw_clip_04_1)-K01-1adet.step"
+  },
+  {
+   "no": 49,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_04_2",
+   "dosya": "049-Profil-klipsi-(Clip_04_2)-K01-1adet.step"
+  },
+  {
+   "no": 50,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_04_2",
+   "dosya": "050-Sunta-vidasi-3.5x16-(Screw_clip_04_2)-K01-1adet.step"
+  },
+  {
+   "no": 51,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_04",
+   "dosya": "051-Sensor-kutusu-(SensorPod_04)-K01-1adet.step"
+  },
+  {
+   "no": 52,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_04",
+   "dosya": "052-Sensor-kutusu-kapagi-(SensorPodLid_04)-K01-1adet.step"
+  },
+  {
+   "no": 53,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_04",
+   "dosya": "053-VL53L1X-sensor-karti-(VL53L1X_04)-K01-1adet.step"
+  },
+  {
+   "no": 54,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_04_1",
+   "dosya": "054-Sunta-vidasi-3.5x16-(Screw_pod_04_1)-K01-1adet.step"
+  },
+  {
+   "no": 55,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_04_2",
+   "dosya": "055-Sunta-vidasi-3.5x16-(Screw_pod_04_2)-K01-1adet.step"
+  },
+  {
+   "no": 56,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_04",
+   "dosya": "056-Kablo-kanali-25x16-yatay-(Duct_04)-K01-1adet.step"
+  },
+  {
+   "no": 57,
+   "tr": "Basamak",
+   "kod": "Tread_05",
+   "dosya": "057-Basamak-(Tread_05)-K01-1adet.step"
+  },
+  {
+   "no": 58,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_05",
+   "dosya": "058-LED-profili-17x8-(LedProfile_05)-K01-1adet.step"
+  },
+  {
+   "no": 59,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_05",
+   "dosya": "059-COB-LED-serit-24V-(LedStrip_05)-K01-1adet.step"
+  },
+  {
+   "no": 60,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_05",
+   "dosya": "060-Opal-difuzor-(Diffuser_05)-K01-1adet.step"
+  },
+  {
+   "no": 61,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_05_1",
+   "dosya": "061-Profil-klipsi-(Clip_05_1)-K01-1adet.step"
+  },
+  {
+   "no": 62,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_05_1",
+   "dosya": "062-Sunta-vidasi-3.5x16-(Screw_clip_05_1)-K01-1adet.step"
+  },
+  {
+   "no": 63,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_05_2",
+   "dosya": "063-Profil-klipsi-(Clip_05_2)-K01-1adet.step"
+  },
+  {
+   "no": 64,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_05_2",
+   "dosya": "064-Sunta-vidasi-3.5x16-(Screw_clip_05_2)-K01-1adet.step"
+  },
+  {
+   "no": 65,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_05",
+   "dosya": "065-Sensor-kutusu-(SensorPod_05)-K01-1adet.step"
+  },
+  {
+   "no": 66,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_05",
+   "dosya": "066-Sensor-kutusu-kapagi-(SensorPodLid_05)-K01-1adet.step"
+  },
+  {
+   "no": 67,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_05",
+   "dosya": "067-VL53L1X-sensor-karti-(VL53L1X_05)-K01-1adet.step"
+  },
+  {
+   "no": 68,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_05_1",
+   "dosya": "068-Sunta-vidasi-3.5x16-(Screw_pod_05_1)-K01-1adet.step"
+  },
+  {
+   "no": 69,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_05_2",
+   "dosya": "069-Sunta-vidasi-3.5x16-(Screw_pod_05_2)-K01-1adet.step"
+  },
+  {
+   "no": 70,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_05",
+   "dosya": "070-Kablo-kanali-25x16-yatay-(Duct_05)-K01-1adet.step"
+  },
+  {
+   "no": 71,
+   "tr": "Basamak",
+   "kod": "Tread_06",
+   "dosya": "071-Basamak-(Tread_06)-K01-1adet.step"
+  },
+  {
+   "no": 72,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_06",
+   "dosya": "072-LED-profili-17x8-(LedProfile_06)-K01-1adet.step"
+  },
+  {
+   "no": 73,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_06",
+   "dosya": "073-COB-LED-serit-24V-(LedStrip_06)-K01-1adet.step"
+  },
+  {
+   "no": 74,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_06",
+   "dosya": "074-Opal-difuzor-(Diffuser_06)-K01-1adet.step"
+  },
+  {
+   "no": 75,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_06_1",
+   "dosya": "075-Profil-klipsi-(Clip_06_1)-K01-1adet.step"
+  },
+  {
+   "no": 76,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_06_1",
+   "dosya": "076-Sunta-vidasi-3.5x16-(Screw_clip_06_1)-K01-1adet.step"
+  },
+  {
+   "no": 77,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_06_2",
+   "dosya": "077-Profil-klipsi-(Clip_06_2)-K01-1adet.step"
+  },
+  {
+   "no": 78,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_06_2",
+   "dosya": "078-Sunta-vidasi-3.5x16-(Screw_clip_06_2)-K01-1adet.step"
+  },
+  {
+   "no": 79,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_06",
+   "dosya": "079-Sensor-kutusu-(SensorPod_06)-K01-1adet.step"
+  },
+  {
+   "no": 80,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_06",
+   "dosya": "080-Sensor-kutusu-kapagi-(SensorPodLid_06)-K01-1adet.step"
+  },
+  {
+   "no": 81,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_06",
+   "dosya": "081-VL53L1X-sensor-karti-(VL53L1X_06)-K01-1adet.step"
+  },
+  {
+   "no": 82,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_06_1",
+   "dosya": "082-Sunta-vidasi-3.5x16-(Screw_pod_06_1)-K01-1adet.step"
+  },
+  {
+   "no": 83,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_06_2",
+   "dosya": "083-Sunta-vidasi-3.5x16-(Screw_pod_06_2)-K01-1adet.step"
+  },
+  {
+   "no": 84,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_06",
+   "dosya": "084-Kablo-kanali-25x16-yatay-(Duct_06)-K01-1adet.step"
+  },
+  {
+   "no": 85,
+   "tr": "Basamak",
+   "kod": "Tread_07",
+   "dosya": "085-Basamak-(Tread_07)-K01-1adet.step"
+  },
+  {
+   "no": 86,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_07",
+   "dosya": "086-LED-profili-17x8-(LedProfile_07)-K01-1adet.step"
+  },
+  {
+   "no": 87,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_07",
+   "dosya": "087-COB-LED-serit-24V-(LedStrip_07)-K01-1adet.step"
+  },
+  {
+   "no": 88,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_07",
+   "dosya": "088-Opal-difuzor-(Diffuser_07)-K01-1adet.step"
+  },
+  {
+   "no": 89,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_07_1",
+   "dosya": "089-Profil-klipsi-(Clip_07_1)-K01-1adet.step"
+  },
+  {
+   "no": 90,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_07_1",
+   "dosya": "090-Sunta-vidasi-3.5x16-(Screw_clip_07_1)-K01-1adet.step"
+  },
+  {
+   "no": 91,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_07_2",
+   "dosya": "091-Profil-klipsi-(Clip_07_2)-K01-1adet.step"
+  },
+  {
+   "no": 92,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_07_2",
+   "dosya": "092-Sunta-vidasi-3.5x16-(Screw_clip_07_2)-K01-1adet.step"
+  },
+  {
+   "no": 93,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_07",
+   "dosya": "093-Sensor-kutusu-(SensorPod_07)-K01-1adet.step"
+  },
+  {
+   "no": 94,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_07",
+   "dosya": "094-Sensor-kutusu-kapagi-(SensorPodLid_07)-K01-1adet.step"
+  },
+  {
+   "no": 95,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_07",
+   "dosya": "095-VL53L1X-sensor-karti-(VL53L1X_07)-K01-1adet.step"
+  },
+  {
+   "no": 96,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_07_1",
+   "dosya": "096-Sunta-vidasi-3.5x16-(Screw_pod_07_1)-K01-1adet.step"
+  },
+  {
+   "no": 97,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_07_2",
+   "dosya": "097-Sunta-vidasi-3.5x16-(Screw_pod_07_2)-K01-1adet.step"
+  },
+  {
+   "no": 98,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_07",
+   "dosya": "098-Kablo-kanali-25x16-yatay-(Duct_07)-K01-1adet.step"
+  },
+  {
+   "no": 99,
+   "tr": "Basamak",
+   "kod": "Tread_08",
+   "dosya": "099-Basamak-(Tread_08)-K01-1adet.step"
+  },
+  {
+   "no": 100,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_08",
+   "dosya": "100-LED-profili-17x8-(LedProfile_08)-K01-1adet.step"
+  },
+  {
+   "no": 101,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_08",
+   "dosya": "101-COB-LED-serit-24V-(LedStrip_08)-K01-1adet.step"
+  },
+  {
+   "no": 102,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_08",
+   "dosya": "102-Opal-difuzor-(Diffuser_08)-K01-1adet.step"
+  },
+  {
+   "no": 103,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_08_1",
+   "dosya": "103-Profil-klipsi-(Clip_08_1)-K01-1adet.step"
+  },
+  {
+   "no": 104,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_08_1",
+   "dosya": "104-Sunta-vidasi-3.5x16-(Screw_clip_08_1)-K01-1adet.step"
+  },
+  {
+   "no": 105,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_08_2",
+   "dosya": "105-Profil-klipsi-(Clip_08_2)-K01-1adet.step"
+  },
+  {
+   "no": 106,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_08_2",
+   "dosya": "106-Sunta-vidasi-3.5x16-(Screw_clip_08_2)-K01-1adet.step"
+  },
+  {
+   "no": 107,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_08",
+   "dosya": "107-Sensor-kutusu-(SensorPod_08)-K01-1adet.step"
+  },
+  {
+   "no": 108,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_08",
+   "dosya": "108-Sensor-kutusu-kapagi-(SensorPodLid_08)-K01-1adet.step"
+  },
+  {
+   "no": 109,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_08",
+   "dosya": "109-VL53L1X-sensor-karti-(VL53L1X_08)-K01-1adet.step"
+  },
+  {
+   "no": 110,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_08_1",
+   "dosya": "110-Sunta-vidasi-3.5x16-(Screw_pod_08_1)-K01-1adet.step"
+  },
+  {
+   "no": 111,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_08_2",
+   "dosya": "111-Sunta-vidasi-3.5x16-(Screw_pod_08_2)-K01-1adet.step"
+  },
+  {
+   "no": 112,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_08",
+   "dosya": "112-Kablo-kanali-25x16-yatay-(Duct_08)-K01-1adet.step"
+  },
+  {
+   "no": 113,
+   "tr": "Basamak",
+   "kod": "Tread_09",
+   "dosya": "113-Basamak-(Tread_09)-K01-1adet.step"
+  },
+  {
+   "no": 114,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_09",
+   "dosya": "114-LED-profili-17x8-(LedProfile_09)-K01-1adet.step"
+  },
+  {
+   "no": 115,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_09",
+   "dosya": "115-COB-LED-serit-24V-(LedStrip_09)-K01-1adet.step"
+  },
+  {
+   "no": 116,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_09",
+   "dosya": "116-Opal-difuzor-(Diffuser_09)-K01-1adet.step"
+  },
+  {
+   "no": 117,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_09_1",
+   "dosya": "117-Profil-klipsi-(Clip_09_1)-K01-1adet.step"
+  },
+  {
+   "no": 118,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_09_1",
+   "dosya": "118-Sunta-vidasi-3.5x16-(Screw_clip_09_1)-K01-1adet.step"
+  },
+  {
+   "no": 119,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_09_2",
+   "dosya": "119-Profil-klipsi-(Clip_09_2)-K01-1adet.step"
+  },
+  {
+   "no": 120,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_09_2",
+   "dosya": "120-Sunta-vidasi-3.5x16-(Screw_clip_09_2)-K01-1adet.step"
+  },
+  {
+   "no": 121,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_09",
+   "dosya": "121-Sensor-kutusu-(SensorPod_09)-K01-1adet.step"
+  },
+  {
+   "no": 122,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_09",
+   "dosya": "122-Sensor-kutusu-kapagi-(SensorPodLid_09)-K01-1adet.step"
+  },
+  {
+   "no": 123,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_09",
+   "dosya": "123-VL53L1X-sensor-karti-(VL53L1X_09)-K01-1adet.step"
+  },
+  {
+   "no": 124,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_09_1",
+   "dosya": "124-Sunta-vidasi-3.5x16-(Screw_pod_09_1)-K01-1adet.step"
+  },
+  {
+   "no": 125,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_09_2",
+   "dosya": "125-Sunta-vidasi-3.5x16-(Screw_pod_09_2)-K01-1adet.step"
+  },
+  {
+   "no": 126,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_09",
+   "dosya": "126-Kablo-kanali-25x16-yatay-(Duct_09)-K01-1adet.step"
+  },
+  {
+   "no": 127,
+   "tr": "Sahanlik-basamagi",
+   "kod": "Tread_10",
+   "dosya": "127-Sahanlik-basamagi-(Tread_10)-K01-1adet.step"
+  },
+  {
+   "no": 128,
+   "tr": "LED-profili-17x8",
+   "kod": "LedProfile_10",
+   "dosya": "128-LED-profili-17x8-(LedProfile_10)-K01-1adet.step"
+  },
+  {
+   "no": 129,
+   "tr": "COB-LED-serit-24V",
+   "kod": "LedStrip_10",
+   "dosya": "129-COB-LED-serit-24V-(LedStrip_10)-K01-1adet.step"
+  },
+  {
+   "no": 130,
+   "tr": "Opal-difuzor",
+   "kod": "Diffuser_10",
+   "dosya": "130-Opal-difuzor-(Diffuser_10)-K01-1adet.step"
+  },
+  {
+   "no": 131,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_10_1",
+   "dosya": "131-Profil-klipsi-(Clip_10_1)-K01-1adet.step"
+  },
+  {
+   "no": 132,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_10_1",
+   "dosya": "132-Sunta-vidasi-3.5x16-(Screw_clip_10_1)-K01-1adet.step"
+  },
+  {
+   "no": 133,
+   "tr": "Profil-klipsi",
+   "kod": "Clip_10_2",
+   "dosya": "133-Profil-klipsi-(Clip_10_2)-K01-1adet.step"
+  },
+  {
+   "no": 134,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_clip_10_2",
+   "dosya": "134-Sunta-vidasi-3.5x16-(Screw_clip_10_2)-K01-1adet.step"
+  },
+  {
+   "no": 135,
+   "tr": "Sensor-kutusu",
+   "kod": "SensorPod_10",
+   "dosya": "135-Sensor-kutusu-(SensorPod_10)-K01-1adet.step"
+  },
+  {
+   "no": 136,
+   "tr": "Sensor-kutusu-kapagi",
+   "kod": "SensorPodLid_10",
+   "dosya": "136-Sensor-kutusu-kapagi-(SensorPodLid_10)-K01-1adet.step"
+  },
+  {
+   "no": 137,
+   "tr": "VL53L1X-sensor-karti",
+   "kod": "VL53L1X_10",
+   "dosya": "137-VL53L1X-sensor-karti-(VL53L1X_10)-K01-1adet.step"
+  },
+  {
+   "no": 138,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_10_1",
+   "dosya": "138-Sunta-vidasi-3.5x16-(Screw_pod_10_1)-K01-1adet.step"
+  },
+  {
+   "no": 139,
+   "tr": "Sunta-vidasi-3.5x16",
+   "kod": "Screw_pod_10_2",
+   "dosya": "139-Sunta-vidasi-3.5x16-(Screw_pod_10_2)-K01-1adet.step"
+  },
+  {
+   "no": 140,
+   "tr": "Kablo-kanali-25x16-yatay",
+   "kod": "Duct_10",
+   "dosya": "140-Kablo-kanali-25x16-yatay-(Duct_10)-K01-1adet.step"
+  },
+  {
+   "no": 141,
+   "tr": "Kablo-kanali-25x16-egik",
+   "kod": "Trunk_main",
+   "dosya": "141-Kablo-kanali-25x16-egik-(Trunk_main)-K01-1adet.step"
+  },
+  {
+   "no": 142,
+   "tr": "Kablo-kanali-25x16-inis",
+   "kod": "Trunk_drop",
+   "dosya": "142-Kablo-kanali-25x16-inis-(Trunk_drop)-K01-1adet.step"
+  },
+  {
+   "no": 143,
+   "tr": "Siyah-dikme-80x80",
+   "kod": "Post",
+   "dosya": "143-Siyah-dikme-80x80-(Post)-K01-1adet.step"
+  },
+  {
+   "no": 144,
+   "tr": "Pano-govdesi-230x318",
+   "kod": "BrainBox",
+   "dosya": "144-Pano-govdesi-230x318-(BrainBox)-K01-1adet.step"
+  },
+  {
+   "no": 145,
+   "tr": "Pano-kapagi",
+   "kod": "BrainBoxLid",
+   "dosya": "145-Pano-kapagi-(BrainBoxLid)-K01-1adet.step"
+  },
+  {
+   "no": 146,
+   "tr": "Elektronik-plakasi",
+   "kod": "BrainPlate",
+   "dosya": "146-Elektronik-plakasi-(BrainPlate)-K01-1adet.step"
+  },
+  {
+   "no": 147,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_01",
+   "dosya": "147-MOSFET-modulu-(MOSFET_01)-K01-1adet.step"
+  },
+  {
+   "no": 148,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_02",
+   "dosya": "148-MOSFET-modulu-(MOSFET_02)-K01-1adet.step"
+  },
+  {
+   "no": 149,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_03",
+   "dosya": "149-MOSFET-modulu-(MOSFET_03)-K01-1adet.step"
+  },
+  {
+   "no": 150,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_04",
+   "dosya": "150-MOSFET-modulu-(MOSFET_04)-K01-1adet.step"
+  },
+  {
+   "no": 151,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_05",
+   "dosya": "151-MOSFET-modulu-(MOSFET_05)-K01-1adet.step"
+  },
+  {
+   "no": 152,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_06",
+   "dosya": "152-MOSFET-modulu-(MOSFET_06)-K01-1adet.step"
+  },
+  {
+   "no": 153,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_07",
+   "dosya": "153-MOSFET-modulu-(MOSFET_07)-K01-1adet.step"
+  },
+  {
+   "no": 154,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_08",
+   "dosya": "154-MOSFET-modulu-(MOSFET_08)-K01-1adet.step"
+  },
+  {
+   "no": 155,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_09",
+   "dosya": "155-MOSFET-modulu-(MOSFET_09)-K01-1adet.step"
+  },
+  {
+   "no": 156,
+   "tr": "MOSFET-modulu",
+   "kod": "MOSFET_10",
+   "dosya": "156-MOSFET-modulu-(MOSFET_10)-K01-1adet.step"
+  },
+  {
+   "no": 157,
+   "tr": "ESP32-beyin-karti",
+   "kod": "ESP32_01",
+   "dosya": "157-ESP32-beyin-karti-(ESP32_01)-K01-1adet.step"
+  },
+  {
+   "no": 158,
+   "tr": "TCA9548A-I2C-coklayici",
+   "kod": "TCA9548A_01",
+   "dosya": "158-TCA9548A-I2C-coklayici-(TCA9548A_01)-K01-1adet.step"
+  },
+  {
+   "no": 159,
+   "tr": "TCA9548A-I2C-coklayici",
+   "kod": "TCA9548A_02",
+   "dosya": "159-TCA9548A-I2C-coklayici-(TCA9548A_02)-K01-1adet.step"
+  },
+  {
+   "no": 160,
+   "tr": "LM2596-regulator",
+   "kod": "LM2596_01",
+   "dosya": "160-LM2596-regulator-(LM2596_01)-K01-1adet.step"
+  },
+  {
+   "no": 161,
+   "tr": "LM2596-regulator",
+   "kod": "LM2596_02",
+   "dosya": "161-LM2596-regulator-(LM2596_02)-K01-1adet.step"
+  },
+  {
+   "no": 162,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_01",
+   "dosya": "162-Yayli-klemens-5li-(KLEMENS_01)-K01-1adet.step"
+  },
+  {
+   "no": 163,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_02",
+   "dosya": "163-Yayli-klemens-5li-(KLEMENS_02)-K01-1adet.step"
+  },
+  {
+   "no": 164,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_03",
+   "dosya": "164-Yayli-klemens-5li-(KLEMENS_03)-K01-1adet.step"
+  },
+  {
+   "no": 165,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_04",
+   "dosya": "165-Yayli-klemens-5li-(KLEMENS_04)-K01-1adet.step"
+  },
+  {
+   "no": 166,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_05",
+   "dosya": "166-Yayli-klemens-5li-(KLEMENS_05)-K01-1adet.step"
+  },
+  {
+   "no": 167,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_06",
+   "dosya": "167-Yayli-klemens-5li-(KLEMENS_06)-K01-1adet.step"
+  },
+  {
+   "no": 168,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_07",
+   "dosya": "168-Yayli-klemens-5li-(KLEMENS_07)-K01-1adet.step"
+  },
+  {
+   "no": 169,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_08",
+   "dosya": "169-Yayli-klemens-5li-(KLEMENS_08)-K01-1adet.step"
+  },
+  {
+   "no": 170,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_09",
+   "dosya": "170-Yayli-klemens-5li-(KLEMENS_09)-K01-1adet.step"
+  },
+  {
+   "no": 171,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_10",
+   "dosya": "171-Yayli-klemens-5li-(KLEMENS_10)-K01-1adet.step"
+  },
+  {
+   "no": 172,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_11",
+   "dosya": "172-Yayli-klemens-5li-(KLEMENS_11)-K01-1adet.step"
+  },
+  {
+   "no": 173,
+   "tr": "Yayli-klemens-5li",
+   "kod": "KLEMENS_12",
+   "dosya": "173-Yayli-klemens-5li-(KLEMENS_12)-K01-1adet.step"
+  },
+  {
+   "no": 174,
+   "tr": "Plaka-vidasi-3.5x16",
+   "kod": "Screw_plate_1",
+   "dosya": "174-Plaka-vidasi-3.5x16-(Screw_plate_1)-K01-1adet.step"
+  },
+  {
+   "no": 175,
+   "tr": "Plaka-vidasi-3.5x16",
+   "kod": "Screw_plate_2",
+   "dosya": "175-Plaka-vidasi-3.5x16-(Screw_plate_2)-K01-1adet.step"
+  },
+  {
+   "no": 176,
+   "tr": "Plaka-vidasi-3.5x16",
+   "kod": "Screw_plate_3",
+   "dosya": "176-Plaka-vidasi-3.5x16-(Screw_plate_3)-K01-1adet.step"
+  },
+  {
+   "no": 177,
+   "tr": "Plaka-vidasi-3.5x16",
+   "kod": "Screw_plate_4",
+   "dosya": "177-Plaka-vidasi-3.5x16-(Screw_plate_4)-K01-1adet.step"
+  },
+  {
+   "no": 178,
+   "tr": "Guc-kaynagi-LRS-100-24",
+   "kod": "PSU",
+   "dosya": "178-Guc-kaynagi-LRS-100-24-(PSU)-K01-1adet.step"
+  },
+  {
+   "no": 179,
+   "tr": "Guc-kaynagi-klemensi",
+   "kod": "PSU_terminal",
+   "dosya": "179-Guc-kaynagi-klemensi-(PSU_terminal)-K01-1adet.step"
+  },
+  {
+   "no": 180,
+   "tr": "Mod-butonu-12mm",
+   "kod": "ModeButton",
+   "dosya": "180-Mod-butonu-12mm-(ModeButton)-K01-1adet.step"
+  },
+  {
+   "no": 181,
+   "tr": "TEMT6000-isik-sensoru",
+   "kod": "AmbientSensor",
+   "dosya": "181-TEMT6000-isik-sensoru-(AmbientSensor)-K01-1adet.step"
+  }
+ ]
+}

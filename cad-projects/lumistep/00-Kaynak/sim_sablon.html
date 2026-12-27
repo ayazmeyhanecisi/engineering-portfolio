@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alloydrive Lumistep – Simülasyon</title><style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font:13px/1.35 'Segoe UI',Arial,sans-serif;color:#1d232b;background:#e3dfd8}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}.pn{position:fixed;background:rgba(250,248,244,.94);border-radius:10px;padding:12px 14px;box-shadow:0 4px 22px rgba(0,0,0,.18)}
+#h{left:16px;top:16px}#h small{font-weight:700;letter-spacing:3px;color:#c25a12}#h h1{margin:0;font-size:25px;letter-spacing:.5px;color:#15171a}#h p{margin:2px 0 0;color:#5b6878;max-width:270px}
+#b{right:16px;top:16px;width:270px}#b h2{margin:0 0 6px;font-size:13px;color:#26384d}.row{display:grid;grid-template-columns:20px 58px 1fr 36px;gap:7px;align-items:center;padding:3px 5px;border-radius:5px;cursor:pointer;font-variant-numeric:tabular-nums}.row:hover{background:#efe9df}
+.row .mm{color:#5b6878}.row.on{background:#fde6d5}.row.on .mm{color:#a5480a;font-weight:600}.row.f .mm{color:#b3261e;font-weight:700}.bar{height:8px;background:#ddd7cc;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#e86a16}.pw{text-align:right}
+.tot{display:flex;justify-content:space-between;border-top:1px solid #d9d3c8;margin-top:7px;padding-top:7px}.tot b{display:block;font-size:16px;color:#c25a12}.tot span{color:#5b6878;font-size:11.5px}
+#d{left:50%;bottom:14px;transform:translateX(-50%);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:center;max-width:calc(100% - 32px);width:max-content}.g{display:flex;gap:4px;align-items:center}.g>span{color:#5b6878;margin-right:2px}
+button{font:inherit;border:1px solid #cdc6b9;background:#fff;color:#26384d;border-radius:6px;padding:5px 9px;cursor:pointer}button:hover{border-color:#e86a16}button.sel{background:#26384d;color:#fff;border-color:#26384d}button:focus-visible,input:focus-visible{outline:2px solid #e86a16;outline-offset:2px}input[type=range]{accent-color:#e86a16;width:90px}
+#ld{position:fixed;left:50%;top:50%;width:260px;height:8px;margin-left:-130px;background:#cfc8bb;border-radius:4px;overflow:hidden}#ld i{display:block;height:100%;width:0;background:#e86a16}#ld::before{content:""}
+body.cap .pn{display:none!important}@media(max-width:800px){#h p{display:none}#h{padding:8px 10px}#h h1{font-size:18px}#b{width:190px;padding:8px}.row{grid-template-columns:16px 1fr 30px;gap:4px;padding:1px 3px}.row .bar{display:none}#d{gap:6px;padding:8px}#d .g>span{display:none}}
+</style></head><body><canvas id="c"></canvas><div id="ld"><i></i></div>
+<div class="pn" id="h"><small>ALLOYDRIVE</small><h1>LUMISTEP</h1><p>Basamağa tıklayın: ayak konur, altındaki ışık yanar.</p></div>
+<div class="pn" id="b"><h2>Beyin (ESP32): sensör → ışık</h2><div id="rows"></div><div class="tot"><div><b id="cnt">0</b><span>yanan</span></div><div><b id="ma">0</b><span>24 V akım</span></div><div><b id="w">0</b><span>LED gücü</span></div></div></div>
+<div class="pn" id="d"><div class="g"><button id="bwalk" class="sel">Yürüyen kişi</button></div><div class="g"><span>Mod</span><button data-mode="0" class="sel">Yalnız basılan</button><button data-mode="1">+ komşular</button><button data-mode="2">Tümü</button></div>
+<div class="g"><span>Kamera</span><button data-cam="genel">Genel</button><button data-cam="foto">Fotoğraf açısı</button><button data-cam="sensor">Sensör</button><button data-cam="beyin">Beyin</button></div>
+<div class="g"><button id="bx">İç görünüm</button><button id="bc">Sensör konisi</button><button id="bf">5. sensörü kopar</button></div>
+<div class="g"><label>Gün ışığı <input id="day" type="range" min="0" max="100" value="16"></label><label>Hız <input id="spd" type="range" min="20" max="200" value="100"></label></div></div>
+<script>/*DATA*/</script><script>/*CORE*/</script><script>/*MAIN*/</script></body></html>
